@@ -1,7 +1,10 @@
-# Hyperix Releases
+Hyperix Launcher Releases Repository
 
-Public signed update artifacts for Hyperix Launcher. Source code is maintained in a separate private repository.
+Made by Vietnamese guy - c0devX
+A Modern Minecraft Launcher with various feature that helps you easily play with your friends without any struggle.
 
-Hyperix Launcher was previously developed under the name HyperKraft. The project has been rebranded to Hyperix Launcher, while some legacy technical identifiers and update infrastructure may temporarily retain the HyperKraft name for compatibility with existing installations.
+No virus, malware or anything harmful that can destroy your pc. Trust me and enjoy using it. Source code is privately so that nobody can fake or replicate my project.
 
-Hyperix Launcher website: https://hadeverl4.github.io/Hyperix-Releases/
+If you have any bugs while using, please "Report a bug" in the Hyperix Launcher button or on this repo issues. I'll fix it early as I can.
+
+Hyperix Launcher website: hyperixl.id.vn
