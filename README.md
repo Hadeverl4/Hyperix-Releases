@@ -1,7 +1,8 @@
 Hyperix Launcher Releases Repository
 
 Made by Vietnamese guy - c0devX
-A Modern Minecraft Launcher with various feature that helps you easily play with your friends without any struggle.
+
+A Modern Minecraft Launcher with various feature that helps you easily play with your friends without getting any struggle.
 
 No virus, malware or anything harmful that can destroy your pc. Trust me and enjoy using it. Source code is privately safe
 
