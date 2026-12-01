@@ -69,6 +69,8 @@ news/images/hyperix-home.png
 news/images/perix-public-beta.png
 news/v1/feed.json
 news/v1/feed.json.sig
+news/v2/feed.json
+news/v2/feed.json.sig
 open-mod.css
 open-mod.html
 open-mod.js
