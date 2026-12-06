@@ -2,6 +2,7 @@
 <html lang="en" data-hx-particles="galaxy">
   <head>
     <meta charset="UTF-8" />
+    <script>/* Clean URLs: GitHub Pages serves /news for news.html, so hide .html (and index.html) in the address bar. */(function(){var p=location.pathname;if(!/\.html$/.test(p)||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))return;history.replaceState(history.state,'',p.replace(/index\.html$/,'').replace(/\.html$/,'')+location.search+location.hash)})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Hyperix Launcher terms and content notice." />
     <title>Terms — Hyperix Launcher</title>
@@ -16,6 +17,7 @@
     <link rel="stylesheet" href="./pages.css" />
     <link rel="stylesheet" href="./motion.css" />
     <link rel="stylesheet" href="./hx-theme.css" />
+    <link rel="stylesheet" href="./news.css">
   </head>
   <body>
     <canvas id="webgl-canvas" class="webgl-canvas" aria-hidden="true"></canvas>
@@ -24,15 +26,15 @@
 
     <main class="policy-page">
       <nav aria-label="Primary navigation">
-        <a class="brand" href="./index.html" aria-label="Hyperix Launcher home">
+        <a class="brand" href="./" aria-label="Hyperix Launcher home">
           <img class="brand-mark" src="./assets/hyperix-artwork-white.png" alt="" aria-hidden="true" />
           <span>Hyperix <em>Launcher</em></span>
         </a>
         <div class="nav-right">
-          <a class="source-link nav-discover" href="./index.html#features" data-i18n="nav_features">Features</a>
-          <a class="source-link nav-discover" href="./index.html#gallery" data-i18n="nav_gallery">Gallery</a>
-          <a class="source-link nav-news" href="./news.html" data-i18n="nav_news">News</a>
-          <a class="source-link" href="./index.html#changelog" data-i18n="nav_changelog">Changelog</a>
+          <a class="source-link nav-discover" href="./#features" data-i18n="nav_features">Features</a>
+          <a class="source-link nav-discover" href="./#gallery" data-i18n="nav_gallery">Gallery</a>
+          <a class="source-link nav-news" href="./news" data-i18n="nav_news">News</a>
+          <a class="source-link" href="./#changelog" data-i18n="nav_changelog">Changelog</a>
           <a class="source-link" id="nav-store-link" data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer" data-i18n="nav_store">Microsoft Store <span aria-hidden="true">↗</span></a>
           <div class="lang-switch" role="group" aria-label="Language selection">
             <button class="lang-btn" type="button" data-lang="en" aria-label="Switch to English">EN</button>
@@ -56,10 +58,10 @@
         <p data-i18n="terms_p_thirdparty">Mods, modpacks, resource packs, shaders, servers and other community content come from their own creators and services. Hyperix uses provider APIs and does not claim ownership of that content. Please follow each provider's terms, the project's license, the author's restrictions and the law. Do not use Hyperix to bypass a creator's distribution choice, game restrictions or platform safeguards.</p>
 
         <h2 data-i18n="terms_h2_skins">Skin contributions</h2>
-        <p data-i18n="terms_p_skins">Only submit a skin that you own or have the right to share. By submitting, you allow Hyperix to review it and, if approved, to publish its image and title in a public GitHub repository and offer it to launcher users. We can reject or remove a skin at any time. Removing a skin from the catalog cannot erase copies in public Git history or copies that users already have. See the <a href="./privacy.html">Privacy Policy</a> for the data involved.</p>
+        <p data-i18n="terms_p_skins">Only submit a skin that you own or have the right to share. By submitting, you allow Hyperix to review it and, if approved, to publish its image and title in a public GitHub repository and offer it to launcher users. We can reject or remove a skin at any time. Removing a skin from the catalog cannot erase copies in public Git history or copies that users already have. See the <a href="./privacy">Privacy Policy</a> for the data involved.</p>
 
         <h2 data-i18n="terms_h2_connect">Hyperix Connect</h2>
-        <p data-i18n="terms_p_connect">Hyperix Connect is optional for Microsoft and Ely.by accounts and required to add a Hyperix Play profile. Do not use it to harass, threaten or impersonate others, choose offensive names, send unwanted requests, or disrupt rooms and relay servers. A room's host can remove players, and you can block or report a player from their menu in your friends list. We may limit or remove access to protect people or the service. People in your room connect with you and can see your public IP address on direct connections, so only join people you trust. Online features depend on other players' networks and can change or stop. You can delete your account as described in the <a href="./privacy.html">Privacy Policy</a>.</p>
+        <p data-i18n="terms_p_connect">Hyperix Connect is optional for Microsoft and Ely.by accounts and required to add a Hyperix Play profile. Do not use it to harass, threaten or impersonate others, choose offensive names, send unwanted requests, or disrupt rooms and relay servers. A room's host can remove players, and you can block or report a player from their menu in your friends list. We may limit or remove access to protect people or the service. People in your room connect with you and can see your public IP address on direct connections, so only join people you trust. Online features depend on other players' networks and can change or stop. You can delete your account as described in the <a href="./privacy">Privacy Policy</a>.</p>
 
         <h2 data-i18n="terms_h2_security">Security and compatibility</h2>
         <p data-i18n="terms_p_security">Third-party game content can be incompatible, unstable or harmful. Hyperix shows where content came from and whether it changed locally when it can, but this is information about origin, not a malware certification. Review content carefully, keep backups and use sources you trust. Hyperix may disable or change an integration when a provider's rules, API or safety needs require it.</p>
@@ -71,8 +73,18 @@
         <p data-i18n="terms_p_availability">Hyperix is an independent project. Features and supported providers can change, and you may need to update for security, compatibility or policy reasons. Nothing here takes away rights the law gives you where you live.</p>
 
         <h2 data-i18n="terms_h2_contact">Contact</h2>
-        <p data-i18n="terms_p_contact">For support, security reports, privacy questions or a copyright concern, visit the <a href="./support.html">Hyperix support page</a> or email <a href="mailto:hyperix.contact@gmail.com">hyperix.contact@gmail.com</a>.</p>
+        <p data-i18n="terms_p_contact">For support, security reports, privacy questions or a copyright concern, visit the <a href="./support">Hyperix support page</a> or email <a href="mailto:hyperix.contact@gmail.com">hyperix.contact@gmail.com</a>.</p>
       </article>
+      <section class="hx-news-teaser" id="news" aria-labelledby="news-teaser-title" hidden>
+        <div class="hx-news-teaser-head">
+          <div>
+            <p class="eyebrow" data-i18n="news_teaser_eyebrow">Hyperix news</p>
+            <h2 id="news-teaser-title" data-i18n="news_teaser_title">What's new <em>in Hyperix.</em></h2>
+          </div>
+        </div>
+        <div class="news-teaser-list" id="news-teaser-list"></div>
+        <div class="hx-news-teaser-more"><a class="button secondary" href="./news" data-i18n="news_teaser_all">More news <span aria-hidden="true">→</span></a></div>
+      </section>
     </main>
 
     <footer class="hx-footer">
@@ -87,23 +99,23 @@
         <div class="hx-footer-cols" role="navigation" aria-label="Footer">
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_product">Product</span>
-            <a href="./index.html#features" data-i18n="nav_features">Features</a>
-            <a href="./index.html#gallery" data-i18n="nav_gallery">Gallery</a>
-            <a href="./index.html#changelog" data-i18n="nav_changelog">Changelog</a>
-            <a href="./release-notes.html" data-i18n="footer_release_notes">Release notes</a>
-            <a href="./news.html" data-i18n="footer_news">News</a>
+            <a href="./#features" data-i18n="nav_features">Features</a>
+            <a href="./#gallery" data-i18n="nav_gallery">Gallery</a>
+            <a href="./#changelog" data-i18n="nav_changelog">Changelog</a>
+            <a href="./release-notes" data-i18n="footer_release_notes">Release notes</a>
+            <a href="./news" data-i18n="footer_news">News</a>
           </div>
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_get">Get Hyperix</span>
             <a data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer">Microsoft Store</a>
-            <a href="./index.html#available-platforms" data-i18n="footer_download">Download for Windows</a>
-            <a href="./index.html#contributors" data-i18n="footer_donate">Support development</a>
+            <a href="./download" data-i18n="footer_download">Download</a>
+            <a href="./#contributors" data-i18n="footer_donate">Support development</a>
           </div>
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_help">Help &amp; legal</span>
-            <a href="./privacy.html" data-i18n="footer_privacy">Privacy</a>
-            <a href="./terms.html" data-i18n="footer_terms">Terms</a>
-            <a href="./support.html" data-i18n="footer_support">Support</a>
+            <a href="./privacy" data-i18n="footer_privacy">Privacy</a>
+            <a href="./terms" data-i18n="footer_terms">Terms</a>
+            <a href="./support" data-i18n="footer_support">Support</a>
             <a href="mailto:hyperix.contact@gmail.com" data-i18n="footer_contact">Contact <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -130,9 +142,9 @@
           terms_h2_thirdparty: "Third-party content",
           terms_p_thirdparty: "Mods, modpacks, resource packs, shaders, servers and other community content come from their own creators and services. Hyperix uses provider APIs and does not claim ownership of that content. Please follow each provider's terms, the project's license, the author's restrictions and the law. Do not use Hyperix to bypass a creator's distribution choice, game restrictions or platform safeguards.",
           terms_h2_skins: "Skin contributions",
-          terms_p_skins: "Only submit a skin that you own or have the right to share. By submitting, you allow Hyperix to review it and, if approved, to publish its image and title in a public GitHub repository and offer it to launcher users. We can reject or remove a skin at any time. Removing a skin from the catalog cannot erase copies in public Git history or copies that users already have. See the <a href=\"./privacy.html\">Privacy Policy</a> for the data involved.",
+          terms_p_skins: "Only submit a skin that you own or have the right to share. By submitting, you allow Hyperix to review it and, if approved, to publish its image and title in a public GitHub repository and offer it to launcher users. We can reject or remove a skin at any time. Removing a skin from the catalog cannot erase copies in public Git history or copies that users already have. See the <a href=\"./privacy\">Privacy Policy</a> for the data involved.",
           terms_h2_connect: "Hyperix Connect",
-          terms_p_connect: "Hyperix Connect is optional for Microsoft and Ely.by accounts and required to add a Hyperix Play profile. Do not use it to harass, threaten or impersonate others, choose offensive names, send unwanted requests, or disrupt rooms and relay servers. A room's host can remove players, and you can block or report a player from their menu in your friends list. We may limit or remove access to protect people or the service. People in your room connect with you and can see your public IP address on direct connections, so only join people you trust. Online features depend on other players' networks and can change or stop. You can delete your account as described in the <a href=\"./privacy.html\">Privacy Policy</a>.",
+          terms_p_connect: "Hyperix Connect is optional for Microsoft and Ely.by accounts and required to add a Hyperix Play profile. Do not use it to harass, threaten or impersonate others, choose offensive names, send unwanted requests, or disrupt rooms and relay servers. A room's host can remove players, and you can block or report a player from their menu in your friends list. We may limit or remove access to protect people or the service. People in your room connect with you and can see your public IP address on direct connections, so only join people you trust. Online features depend on other players' networks and can change or stop. You can delete your account as described in the <a href=\"./privacy\">Privacy Policy</a>.",
           terms_h2_security: "Security and compatibility",
           terms_p_security: "Third-party game content can be incompatible, unstable or harmful. Hyperix shows where content came from and whether it changed locally when it can, but this is information about origin, not a malware certification. Review content carefully, keep backups and use sources you trust. Hyperix may disable or change an integration when a provider's rules, API or safety needs require it.",
           terms_h2_use: "Rules of use",
@@ -140,7 +152,7 @@
           terms_h2_availability: "Changes to Hyperix",
           terms_p_availability: "Hyperix is an independent project. Features and supported providers can change, and you may need to update for security, compatibility or policy reasons. Nothing here takes away rights the law gives you where you live.",
           terms_h2_contact: "Contact",
-          terms_p_contact: "For support, security reports, privacy questions or a copyright concern, visit the <a href=\"./support.html\">Hyperix support page</a> or email <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>.",
+          terms_p_contact: "For support, security reports, privacy questions or a copyright concern, visit the <a href=\"./support\">Hyperix support page</a> or email <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>.",
           footer_privacy: "Privacy",
           footer_support: "Support",
           footer_home: "Home"
@@ -157,9 +169,9 @@
           terms_h2_thirdparty: "Nội dung của bên thứ ba",
           terms_p_thirdparty: "Mod, modpack, gói tài nguyên, shader, máy chủ và các nội dung cộng đồng khác đến từ tác giả và dịch vụ của chúng. Hyperix dùng API của các nhà cung cấp và không nhận quyền sở hữu nội dung đó. Hãy tuân theo điều khoản của nhà cung cấp, giấy phép của dự án, giới hạn của tác giả và pháp luật. Không dùng Hyperix để vượt qua lựa chọn phân phối của tác giả, giới hạn của game hoặc biện pháp bảo vệ của nền tảng.",
           terms_h2_skins: "Đóng góp skin",
-          terms_p_skins: "Chỉ gửi skin bạn sở hữu hoặc có quyền chia sẻ. Khi gửi, bạn cho phép Hyperix xét duyệt và, nếu được duyệt, công khai ảnh và tên skin trên một repository GitHub công khai và cung cấp cho người dùng launcher. Chúng tôi có thể từ chối hoặc gỡ skin bất cứ lúc nào. Gỡ skin khỏi danh mục không xoá được bản sao trong lịch sử Git công khai hoặc bản sao người dùng đã có. Xem <a href=\"./privacy.html\">Chính sách quyền riêng tư</a> để biết dữ liệu liên quan.",
+          terms_p_skins: "Chỉ gửi skin bạn sở hữu hoặc có quyền chia sẻ. Khi gửi, bạn cho phép Hyperix xét duyệt và, nếu được duyệt, công khai ảnh và tên skin trên một repository GitHub công khai và cung cấp cho người dùng launcher. Chúng tôi có thể từ chối hoặc gỡ skin bất cứ lúc nào. Gỡ skin khỏi danh mục không xoá được bản sao trong lịch sử Git công khai hoặc bản sao người dùng đã có. Xem <a href=\"./privacy\">Chính sách quyền riêng tư</a> để biết dữ liệu liên quan.",
           terms_h2_connect: "Hyperix Connect",
-          terms_p_connect: "Hyperix Connect là tuỳ chọn với tài khoản Microsoft và Ely.by, và bắt buộc khi thêm hồ sơ Hyperix Play. Không dùng để quấy rối, đe doạ hay mạo danh người khác, đặt tên phản cảm, gửi lời mời không mong muốn, hoặc phá hoại phòng chơi và máy chủ chuyển tiếp. Chủ phòng có thể mời người chơi ra khỏi phòng, và bạn có thể chặn hoặc báo cáo một người chơi từ menu của họ trong danh sách bạn bè. Chúng tôi có thể hạn chế hoặc gỡ quyền truy cập để bảo vệ mọi người hoặc dịch vụ. Những người trong phòng kết nối với bạn và có thể thấy địa chỉ IP công khai của bạn khi kết nối trực tiếp, nên chỉ nên chơi với người bạn tin tưởng. Tính năng trực tuyến phụ thuộc vào mạng của những người chơi khác và có thể thay đổi hoặc ngừng hoạt động. Bạn có thể xoá tài khoản như mô tả trong <a href=\"./privacy.html\">Chính sách quyền riêng tư</a>.",
+          terms_p_connect: "Hyperix Connect là tuỳ chọn với tài khoản Microsoft và Ely.by, và bắt buộc khi thêm hồ sơ Hyperix Play. Không dùng để quấy rối, đe doạ hay mạo danh người khác, đặt tên phản cảm, gửi lời mời không mong muốn, hoặc phá hoại phòng chơi và máy chủ chuyển tiếp. Chủ phòng có thể mời người chơi ra khỏi phòng, và bạn có thể chặn hoặc báo cáo một người chơi từ menu của họ trong danh sách bạn bè. Chúng tôi có thể hạn chế hoặc gỡ quyền truy cập để bảo vệ mọi người hoặc dịch vụ. Những người trong phòng kết nối với bạn và có thể thấy địa chỉ IP công khai của bạn khi kết nối trực tiếp, nên chỉ nên chơi với người bạn tin tưởng. Tính năng trực tuyến phụ thuộc vào mạng của những người chơi khác và có thể thay đổi hoặc ngừng hoạt động. Bạn có thể xoá tài khoản như mô tả trong <a href=\"./privacy\">Chính sách quyền riêng tư</a>.",
           terms_h2_security: "Bảo mật và tính tương thích",
           terms_p_security: "Nội dung game của bên thứ ba có thể không tương thích, không ổn định hoặc gây hại. Khi có thể, Hyperix cho biết nội dung đến từ đâu và có bị thay đổi trên máy không, nhưng đây chỉ là thông tin về nguồn gốc, không phải chứng nhận không có mã độc. Hãy kiểm tra kỹ nội dung, sao lưu dữ liệu và dùng nguồn bạn tin tưởng. Hyperix có thể tắt hoặc thay đổi một tích hợp khi quy định, API hoặc yêu cầu an toàn của nhà cung cấp đòi hỏi.",
           terms_h2_use: "Quy tắc sử dụng",
@@ -167,7 +179,7 @@
           terms_h2_availability: "Thay đổi của Hyperix",
           terms_p_availability: "Hyperix là dự án độc lập. Tính năng và các nhà cung cấp được hỗ trợ có thể thay đổi, và bạn có thể cần cập nhật vì lý do bảo mật, tương thích hoặc chính sách. Các điều khoản này không làm mất những quyền mà pháp luật nơi bạn sống dành cho bạn.",
           terms_h2_contact: "Liên hệ",
-          terms_p_contact: "Nếu cần hỗ trợ, báo cáo bảo mật, có câu hỏi về quyền riêng tư hoặc vấn đề bản quyền, hãy vào <a href=\"./support.html\">trang hỗ trợ Hyperix</a> hoặc gửi email tới <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>.",
+          terms_p_contact: "Nếu cần hỗ trợ, báo cáo bảo mật, có câu hỏi về quyền riêng tư hoặc vấn đề bản quyền, hãy vào <a href=\"./support\">trang hỗ trợ Hyperix</a> hoặc gửi email tới <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>.",
           footer_privacy: "Quyền riêng tư",
           footer_support: "Hỗ trợ",
           footer_home: "Trang chủ"
@@ -219,10 +231,12 @@
       setLanguage(savedLang || browserLang || 'en');
     </script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-    <script src="./particle-morph.js" defer></script>
+    <script src="./particle-morph.js?v=shapes7-20261206" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous" defer></script>
     <script src="./nav-state.js" defer></script>
-    <script src="./motion.js" defer></script>
+    <script src="./motion.js?v=shapes7-20261206" defer></script>
+    <script src="./news-blocks.js" defer></script>
+    <script src="./news-teaser.js" defer></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "857de82d4a984d5abd2bb400f3a44d8e"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

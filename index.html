@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>/* Clean URLs: GitHub Pages serves /news for news.html, so hide .html (and index.html) in the address bar. */(function(){var p=location.pathname;if(!/\.html$/.test(p)||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))return;history.replaceState(history.state,'',p.replace(/index\.html$/,'').replace(/\.html$/,'')+location.search+location.hash)})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Hyperix Launcher is an independent Minecraft desktop launcher for safe, isolated instance management." />
     <title>Hyperix Launcher</title>
@@ -20,15 +21,9 @@
     <link rel="stylesheet" href="./hx-theme.css" />
     <link rel="stylesheet" href="./news.css" />
     <style>html.splash-locked,html.splash-locked body{overflow:hidden!important;overscroll-behavior:none}html.splash-skip .cinematic-intro{display:none!important}</style>
-    <script>/* Brand splash: ~1.4s on the first visit of a session, skipped afterwards. */window.hyperixSplashStart=performance.now();var hxSeen=false;try{hxSeen=sessionStorage.getItem('hyperix_splash_seen')==='1';sessionStorage.setItem('hyperix_splash_seen','1')}catch(e){}window.hyperixSplashMin=hxSeen?0:1400;document.documentElement.classList.add(hxSeen?'splash-skip':'splash-locked');if('scrollRestoration' in history)history.scrollRestoration='manual';window.scrollTo(0,0);function hxSplashMark(){if(document.body)document.body.classList.add('cinematic-min-elapsed','cinematic-timeout');else document.addEventListener('DOMContentLoaded',hxSplashMark,{once:true})}setTimeout(hxSplashMark,window.hyperixSplashMin);</script>
+    <script>/* No loading screen: the page opens straight on the hero (the skip path of the old brand splash). */window.hyperixSplashStart=performance.now();window.hyperixSplashMin=0;document.documentElement.classList.add('splash-skip');if('scrollRestoration' in history)history.scrollRestoration='manual';window.scrollTo(0,0);function hxSplashMark(){if(document.body)document.body.classList.add('cinematic-min-elapsed','cinematic-timeout');else document.addEventListener('DOMContentLoaded',hxSplashMark,{once:true})}setTimeout(hxSplashMark,window.hyperixSplashMin);</script>
   </head>
   <body>
-    <div class="cinematic-intro" id="cinematic-intro" aria-hidden="true">
-      <div class="cinematic-intro-light"></div>
-      <div class="cinematic-intro-ring"></div>
-      <div class="cinematic-intro-copy"><span>HYPERIX</span><small>A MINECRAFT LAUNCHER</small></div>
-      <div class="cinematic-intro-progress"></div>
-    </div>
     <!-- Hero Video Background Layer (Hidden/Invisible until video actually plays; zero loading spinners) -->
     <div class="hero-video-backdrop" aria-hidden="true">
       <div class="hero-video-poster"></div>
@@ -56,7 +51,7 @@
         <div class="nav-right">
           <a class="source-link nav-discover" href="#features" data-i18n="nav_features">Features</a>
           <a class="source-link nav-discover" href="#gallery" data-i18n="nav_gallery">Gallery</a>
-          <a class="source-link nav-news" href="./news.html" data-i18n="nav_news">News</a>
+          <a class="source-link nav-news" href="./news" data-i18n="nav_news">News</a>
           <a class="source-link" href="#changelog" data-i18n="nav_changelog">Changelog</a>
           <span class="release-badge" id="live-version-badge"><span class="pulse-dot" aria-hidden="true"></span> <span id="live-version-text">v2.0.4 Live</span></span>
           <a class="source-link" id="nav-store-link" data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer" data-i18n="nav_store">Microsoft Store <span aria-hidden="true">↗</span></a>
@@ -98,17 +93,17 @@
             </div>
           </a>
 
-          <a class="button primary" id="primary-download-btn" href="https://github.com/Hadeverl4/Hyperix-Releases/releases/download/v2.0.4/Hyperix-Launcher_2.0.4_x64-setup.exe">
+          <a class="button primary" id="primary-download-btn" href="./download">
             <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.551H10.949M0 12.6h9.75V22.05L0 20.7m10.949-8.1H24V24l-13.051-1.8" />
             </svg>
-            <span id="primary-download-btn-text" data-i18n="btn_download">Download for Windows</span>
+            <span id="primary-download-btn-text" data-i18n="btn_download">Download Hyperix</span>
             <span aria-hidden="true">↓</span>
           </a>
 
           <a class="button secondary" href="#changelog" data-i18n="btn_changelog">Releases & Changelog <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="hx-hero-hint" data-i18n="hero_hint">The download button starts the installer directly. <a href="#installation">Verify the SHA-256 checksum ↓</a></p>
+        <p class="hx-hero-hint" data-i18n="hero_hint">The download page lets you choose Windows, Linux or Microsoft Store, and shows the SHA-256 checksum.</p>
         <a class="hero-scroll-cue" href="#gallery" aria-label="Explore Hyperix features">EXPLORE HYPERIX <span aria-hidden="true">↓</span></a>
         </div>
         <div class="hx-hero-meta">
@@ -277,7 +272,7 @@
           </div>
           <div class="hx-trust-item">
             <strong data-i18n="trust_4_title">Free, no ads</strong>
-            <p data-i18n="trust_4_desc">The launcher is free to download and use, with no advertisements or bundled adware. Technical telemetry can be turned off in Settings. <a href="./privacy.html">Privacy policy ↗</a></p>
+            <p data-i18n="trust_4_desc">The launcher is free to download and use, with no advertisements or bundled adware. Technical telemetry can be turned off in Settings. <a href="./privacy">Privacy policy ↗</a></p>
           </div>
         </div>
       </section>
@@ -297,7 +292,7 @@
           </details>
           <details class="hx-faq-item" data-store-link hidden>
             <summary><span data-i18n="faq_3_q">Microsoft Store or the direct installer?</span></summary>
-            <p data-i18n="faq_3_a">Both install the same Hyperix app. The Microsoft Store handles installation and updates for you. The direct installer (.exe) may trigger a Windows SmartScreen notice for new releases, so verify the SHA-256 checksum shown in the download section.</p>
+            <p data-i18n="faq_3_a">Both install the same Hyperix app. The Microsoft Store handles installation and updates for you. The direct installer (.exe) may trigger a Windows SmartScreen notice for new releases, so verify the SHA-256 checksum shown on the download page.</p>
           </details>
           <details class="hx-faq-item">
             <summary><span data-i18n="faq_4_q">Is my Microsoft account safe?</span></summary>
@@ -316,29 +311,6 @@
             <p data-i18n="faq_7_a">Windows 10 version 2004 or later, or Windows 11, on a 64-bit (x64) PC, plus an internet connection for sign-in and downloads. You don't need to install Java first: Hyperix downloads a verified Eclipse Temurin runtime when a game version needs it.</p>
           </details>
         </div>
-      </section>
-      <section class="status editorial-status" id="available-platforms" aria-label="Project status">
-        <p class="eyebrow" data-i18n="status_eyebrow">Project status</p>
-        <h2 data-i18n="status_title">Free for Windows<br /><em>as an independent release.</em></h2>
-        <p data-i18n="status_desc">Hyperix is available as an independent Windows release. It is free to download and use, with no advertisements or bundled adware.</p>
-        <div class="editorial-cta">
-          <a id="available-windows-download" href="https://github.com/Hadeverl4/Hyperix-Releases/releases/download/v2.0.4/Hyperix-Launcher_2.0.4_x64-setup.exe">Download for Windows ↓</a>
-          <a data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer">Microsoft Store <span aria-hidden="true">↗</span></a>
-          <a href="./support.html">Support <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-      <section class="installation-section" id="installation" aria-label="Installation and verification">
-        <aside class="download-notice" aria-label="Windows download verification">
-          <div class="download-notice-header">
-            <strong data-i18n="notice_header">Windows Installation & Integrity</strong>
-          </div>
-          <p data-i18n="notice_body">Windows SmartScreen may show a temporary warning for new releases of the direct installer (.exe). Always verify the SHA-256 checksum below before running it.</p>
-          <button class="hash-toggle" type="button" id="hash-toggle" aria-expanded="false" aria-controls="hash-container" data-i18n="hash_show">Show SHA-256 checksum</button>
-          <div class="hash-container" id="hash-container" hidden>
-            <code id="sha256-code">v2.0.4 SHA-256: 3c778d99d7f4837f61fd224b800479456305759784928d403e04e1640aeaf182</code>
-            <button class="copy-hash-btn" type="button" id="copy-hash-btn" aria-label="Copy SHA-256 checksum" data-i18n="copy_btn">Copy</button>
-          </div>
-        </aside>
       </section>
       <section class="p2p-preview" id="p2p-preview" aria-labelledby="p2p-title">
         <div class="p2p-preview-heading p2p-preview-heading--centered">
@@ -375,16 +347,6 @@
           <p data-i18n="p2p_disclaimer">Beta, included in Hyperix 2.0. Sign in to Hyperix Connect to use it. Players connect directly when their networks allow it; otherwise encrypted game traffic goes through the Hyperix relay.</p>
         </div>
       </section>
-      <section class="hx-news-teaser" id="news" aria-labelledby="news-teaser-title" hidden>
-        <div class="hx-news-teaser-head">
-          <div>
-            <p class="eyebrow" data-i18n="news_teaser_eyebrow">Hyperix news</p>
-            <h2 id="news-teaser-title" data-i18n="news_teaser_title">What's new <em>in Hyperix.</em></h2>
-          </div>
-          <a class="hx-news-teaser-all" href="./news.html" data-i18n="news_teaser_all">All news <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="news-teaser-list" id="news-teaser-list"></div>
-      </section>
       <section class="changelog-section" id="changelog" aria-labelledby="changelog-title">
         <div class="changelog-header">
           <div>
@@ -412,7 +374,7 @@
                 </div>
                 <div class="release-actions">
 
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.9" data-i18n="rel_btn_notes">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.9" data-i18n="rel_btn_notes">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <p class="release-summary" data-i18n="rel_1_1_9_summary">Hyperix 1.1.9 mang đến hỗ trợ CurseForge toàn diện, theo dõi nội dung instance thời gian thực, hiển thị tiến trình tải trên Taskbar Windows và tinh chỉnh giao diện hộp thoại mượt mà.</p>
@@ -436,7 +398,7 @@
                 </div>
                 <div class="release-actions">
 
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.8" data-i18n="rel_btn_notes">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.8" data-i18n="rel_btn_notes">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <p class="release-summary" data-i18n="rel_1_1_8_summary">Hyperix 1.1.8 improves instance content management and settings, adds safer Modrinth included-content filtering, and fixes UI layering.</p>
@@ -461,7 +423,7 @@
                 </div>
                 <div class="release-actions">
 
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.7" data-i18n="rel_btn_notes">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.7" data-i18n="rel_btn_notes">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -483,7 +445,7 @@
                   <time class="release-date" datetime="2026-09-06">6 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.6">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.6">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -502,7 +464,7 @@
                   <time class="release-date" datetime="2026-09-06">6 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.5">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.5">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -522,7 +484,7 @@
                   <time class="release-date" datetime="2026-09-06">6 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.4">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.4">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -542,7 +504,7 @@
                   <time class="release-date" datetime="2026-09-05">5 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.3">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.3">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -561,7 +523,7 @@
                   <time class="release-date" datetime="2026-09-05">5 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.2">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.2">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -584,7 +546,7 @@
                   <time class="release-date" datetime="2026-09-05">5 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.1">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.1">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -606,7 +568,7 @@
                   <time class="release-date" datetime="2026-09-05">5 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.1.0">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.1.0">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -629,7 +591,7 @@
                   <time class="release-date" datetime="2026-09-01">1 September 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.0.5">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.0.5">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -649,7 +611,7 @@
                   <time class="release-date" datetime="2026-08-30">30 August 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.0.4">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.0.4">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -669,7 +631,7 @@
                   <time class="release-date" datetime="2026-08-30">30 August 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.0.3">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.0.3">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -689,7 +651,7 @@
                   <time class="release-date" datetime="2026-08-30">30 August 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.0.2">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.0.2">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -709,7 +671,7 @@
                   <time class="release-date" datetime="2026-08-29">29 August 2026</time>
                 </div>
                 <div class="release-actions">
-                  <a class="release-btn secondary" href="./release-notes.html?version=v1.0.1">Release notes <span aria-hidden="true">↗</span></a>
+                  <a class="release-btn secondary" href="./release-notes?version=v1.0.1">Release notes <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
               <ul class="release-bullets">
@@ -720,7 +682,7 @@
         </div>
 
         <div class="changelog-expand-bar">
-          <a class="hx-all-notes" href="./release-notes.html" data-i18n="changelog_all_notes">All release notes ↗</a>
+          <a class="hx-all-notes" href="./release-notes" data-i18n="changelog_all_notes">All release notes ↗</a>
           <button class="changelog-expand-btn" type="button" id="changelog-toggle-btn">
             <span>Show full history (9 earlier releases)</span>
             <span class="expand-arrow" aria-hidden="true">▾</span>
@@ -737,10 +699,10 @@
         <div class="hx-credits-body">
           <ul class="hx-credits-list" role="list">
           <li class="hx-credit is-maintainer"><span class="hx-credit-mark" aria-hidden="true">H</span><span class="hx-credit-name">Hadeverl4</span><span class="hx-credit-role" data-i18n="credits_role_maintainer">Maintainer</span></li>
-          <li class="hx-credit"><span class="hx-credit-mark" aria-hidden="true">S</span><span class="hx-credit-name">supertomllll</span><span class="hx-credit-role" data-i18n="credits_role_contributor">Contributor</span></li>
-          <li class="hx-credit"><span class="hx-credit-mark" aria-hidden="true">K</span><span class="hx-credit-name">kbaro</span><span class="hx-credit-role" data-i18n="credits_role_contributor">Contributor</span></li>
+          <li class="hx-credit"><span class="hx-credit-mark" aria-hidden="true">S</span><span class="hx-credit-name">Supertomllll</span><span class="hx-credit-role" data-i18n="credits_role_sponsor">Sponsor</span></li>
+          <li class="hx-credit"><span class="hx-credit-mark" aria-hidden="true">K</span><span class="hx-credit-name">Kbaro</span><span class="hx-credit-role" data-i18n="credits_role_tester">Prototype Tester</span></li>
           </ul>
-          <p class="hx-credits-thanks" data-i18n="credits_thanks">Thanks also to everyone who tests releases and reports issues. <a href="./support.html">Get involved ↗</a></p>
+          <p class="hx-credits-thanks" data-i18n="credits_thanks">Thanks also to everyone who tests releases and reports issues. <a href="./support">Get involved ↗</a></p>
           <div class="hx-support">
             <p class="hx-support-label" data-i18n="credits_support_label">Support development</p>
             <p class="hx-support-copy" data-i18n="credits_support_copy">Donations are voluntary and help cover infrastructure and development time. They don't unlock features or in-game perks.</p>
@@ -750,6 +712,16 @@
             </div>
           </div>
         </div>
+      </section>
+      <section class="hx-news-teaser" id="news" aria-labelledby="news-teaser-title" hidden>
+        <div class="hx-news-teaser-head">
+          <div>
+            <p class="eyebrow" data-i18n="news_teaser_eyebrow">Hyperix news</p>
+            <h2 id="news-teaser-title" data-i18n="news_teaser_title">What's new <em>in Hyperix.</em></h2>
+          </div>
+        </div>
+        <div class="news-teaser-list" id="news-teaser-list"></div>
+        <div class="hx-news-teaser-more"><a class="button secondary" href="./news" data-i18n="news_teaser_all">More news <span aria-hidden="true">→</span></a></div>
       </section>
 
 
@@ -805,20 +777,20 @@
             <a href="#features" data-i18n="nav_features">Features</a>
             <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
             <a href="#changelog" data-i18n="nav_changelog">Changelog</a>
-            <a href="./release-notes.html" data-i18n="footer_release_notes">Release notes</a>
-            <a href="./news.html" data-i18n="footer_news">News</a>
+            <a href="./release-notes" data-i18n="footer_release_notes">Release notes</a>
+            <a href="./news" data-i18n="footer_news">News</a>
           </div>
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_get">Get Hyperix</span>
             <a data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer">Microsoft Store</a>
-            <a href="#available-platforms" data-i18n="footer_download">Download for Windows</a>
+            <a href="./download" data-i18n="footer_download">Download</a>
             <a href="#contributors" data-i18n="footer_donate">Support development</a>
           </div>
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_help">Help &amp; legal</span>
-            <a href="./privacy.html" data-i18n="footer_privacy">Privacy</a>
-            <a href="./terms.html" data-i18n="footer_terms">Terms</a>
-            <a href="./support.html" data-i18n="footer_support">Support</a>
+            <a href="./privacy" data-i18n="footer_privacy">Privacy</a>
+            <a href="./terms" data-i18n="footer_terms">Terms</a>
+            <a href="./support" data-i18n="footer_support">Support</a>
             <a href="mailto:hyperix.contact@gmail.com" data-i18n="footer_contact">Contact <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -838,13 +810,12 @@
 
     <script src="./nav-state.js"></script>
     <script src="./splash-scroll-lock.js" defer></script>
-    <script src="./hash-toggle.js" defer></script>
-    <script src="./scroll-reveal.js" defer></script>
+    <script src="./scroll-reveal.js?v=shapes7-20261206" defer></script>
     <script src="./p2p-wave-demo.js" defer></script>
     <script src="./p2p-showcase.js" defer></script>
     <!-- Three.js particle morph background -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="./particle-morph.js"></script>
+    <script src="./particle-morph.js?v=shapes7-20261206"></script>
 
     <script src="./site-copy.js"></script>
     <script src="./vi-copy-polish.js?v=gallery-lang-20261021b"></script>
@@ -863,7 +834,7 @@
           hero_lede: "Hyperix helps players create and manage isolated Minecraft instances, organize local content, and understand what belongs to each setup.",
           btn_store_sub: "GET IT FROM",
           btn_store_title: "Microsoft Store",
-          btn_download: "Download for Windows",
+          btn_download: "Download Hyperix",
           btn_changelog: "Releases &amp; Changelog <span aria-hidden=\"true\">↓</span>",
           notice_header: "Windows Installation &amp; Integrity",
           notice_body: "Windows SmartScreen may show a temporary warning for new releases of the direct installer (.exe). Always verify the SHA-256 checksum below before running it.",
@@ -975,7 +946,7 @@
           hero_lede: "Hyperix giúp bạn dễ dàng tạo và quản lý các phiên bản Minecraft độc lập, tổ chức tệp tin nội bộ và kiểm soát toàn diện mọi thành phần cài đặt.",
           btn_store_sub: "TẢI NGAY TỪ",
           btn_store_title: "Microsoft Store",
-          btn_download: "Tải về cho Windows",
+          btn_download: "Tải Hyperix",
           btn_changelog: "Các bản phát hành &amp; Thay đổi <span aria-hidden=\"true\">↓</span>",
           notice_header: "Cài đặt &amp; Kiểm tra toàn vẹn trên Windows",
           notice_body: "Với bộ cài trực tiếp (.exe), Windows SmartScreen đôi khi sẽ cảnh báo tạm thời với bản phát hành mới. Hãy kiểm tra mã SHA-256 bên dưới trước khi mở file.",
@@ -1147,8 +1118,8 @@
       };
 
       // Natural Vietnamese copy takes precedence over legacy translations.
-      Object.assign(translations.en, {"features_kicker":"WHAT HYPERIX DOES","feat_1_title":"Isolated instances","feat_1_desc":"Every setup keeps its own mods, worlds, configs and resource packs, so one experiment never breaks another.","feat_2_title":"Modrinth &amp; CurseForge","feat_2_desc":"Install mods, modpacks, resource packs, shaders and data packs from both catalogs, filtered to match your instance's loader and version.","feat_3_title":"Every major loader","feat_3_desc":"Vanilla, Fabric, Quilt, Forge and NeoForge, each launched exactly as you chose it.","feat_4_title":"Protected sign-in","feat_4_desc":"Sign in with Microsoft or Ely.by. Tokens are encrypted with Windows DPAPI and never written to logs or telemetry.","feat_5_title":"Skins in 3D","feat_5_desc":"Preview skins in interactive 3D, pick Classic or Slim, then apply the skin and cape to your Microsoft account.","feat_6_title":"Servers at a glance","feat_6_desc":"See latency, status and player counts with live pings before you join.","trust_eyebrow":"WHY HYPERIX","trust_title":"Built to respect<br /><em>players and creators.</em>","trust_1_title":"Official sources only","trust_2_title":"Creators decide","trust_3_title":"Your account stays yours","trust_3_desc":"Sign-in credentials are protected with Windows DPAPI on your PC and are never stored in plain text.","trust_4_title":"Free, no ads","trust_4_desc":"The launcher is free to download and use, with no advertisements or bundled adware. Technical telemetry can be turned off in Settings. <a href=\"./privacy.html\">Privacy policy ↗</a>","faq_eyebrow":"QUESTIONS","faq_title":"Good to know<br /><em>before you download.</em>","faq_1_q":"Is Hyperix free?","faq_1_a":"Yes. Hyperix is free to download and use, with no advertisements or bundled adware.","faq_2_q":"Which Minecraft does it run?","faq_2_a":"Minecraft: Java Edition, with Vanilla, Fabric, Quilt, Forge and NeoForge instances. Sign in with a Microsoft account that owns Java Edition. Ely.by accounts are also supported.","faq_3_q":"Microsoft Store or the direct installer?","faq_3_a":"Both install the same Hyperix app. The Microsoft Store handles installation and updates for you. The direct installer (.exe) may trigger a Windows SmartScreen notice for new releases, so verify the SHA-256 checksum shown in the download section.","faq_4_q":"Is my Microsoft account safe?","faq_4_a":"Sign-in tokens are encrypted with Windows DPAPI, tied to your Windows user account, and never stored in plain text. They stay out of the launcher interface, logs, telemetry and crash reports.","faq_5_q":"Where are my worlds and mods stored?","faq_5_a":"On your PC. Instances, worlds, mods, screenshots and settings stay local, and telemetry never includes world names, mod lists or file paths. You can turn telemetry off in Settings → Privacy. If you use Hyperix Connect, your Hyperix ID and friends list are stored online.","faq_6_q":"Can I play with friends?","faq_6_a":"Yes, from Hyperix 2.0. Sign in to Hyperix Connect, add friends, then open Play with friends to host your world or a managed Vanilla server and invite them. The feature is in Beta.","faq_7_q":"What do I need?","faq_7_a":"Windows 10 version 2004 or later, or Windows 11, on a 64-bit (x64) PC, plus an internet connection for sign-in and downloads. You don't need to install Java first: Hyperix downloads a verified Eclipse Temurin runtime when a game version needs it.","hero_hint":"The download button starts the installer directly. <a href=\"#installation\">Verify the SHA-256 checksum ↓</a>","changelog_all_notes":"All release notes ↗"});
-      Object.assign(translations.en, { credits_eyebrow: 'Credits', credits_title: 'Built together,<br /><em>shipped with care.</em>', credits_lede: 'Hyperix is maintained by one developer, with support from contributors who helped shape the app.', credits_role_maintainer: 'Maintainer', credits_role_contributor: 'Contributor', credits_thanks: 'Thanks also to everyone who tests releases and reports issues. <a href="./support.html">Get involved ↗</a>', credits_support_label: 'Support development', credits_support_copy: "Donations are voluntary and help cover infrastructure and development time. They don't unlock features or in-game perks." });
+      Object.assign(translations.en, {"features_kicker":"WHAT HYPERIX DOES","feat_1_title":"Isolated instances","feat_1_desc":"Every setup keeps its own mods, worlds, configs and resource packs, so one experiment never breaks another.","feat_2_title":"Modrinth &amp; CurseForge","feat_2_desc":"Install mods, modpacks, resource packs, shaders and data packs from both catalogs, filtered to match your instance's loader and version.","feat_3_title":"Every major loader","feat_3_desc":"Vanilla, Fabric, Quilt, Forge and NeoForge, each launched exactly as you chose it.","feat_4_title":"Protected sign-in","feat_4_desc":"Sign in with Microsoft or Ely.by. Tokens are encrypted with Windows DPAPI and never written to logs or telemetry.","feat_5_title":"Skins in 3D","feat_5_desc":"Preview skins in interactive 3D, pick Classic or Slim, then apply the skin and cape to your Microsoft account.","feat_6_title":"Servers at a glance","feat_6_desc":"See latency, status and player counts with live pings before you join.","trust_eyebrow":"WHY HYPERIX","trust_title":"Built to respect<br /><em>players and creators.</em>","trust_1_title":"Official sources only","trust_2_title":"Creators decide","trust_3_title":"Your account stays yours","trust_3_desc":"Sign-in credentials are protected with Windows DPAPI on your PC and are never stored in plain text.","trust_4_title":"Free, no ads","trust_4_desc":"The launcher is free to download and use, with no advertisements or bundled adware. Technical telemetry can be turned off in Settings. <a href=\"./privacy\">Privacy policy ↗</a>","faq_eyebrow":"QUESTIONS","faq_title":"Good to know<br /><em>before you download.</em>","faq_1_q":"Is Hyperix free?","faq_1_a":"Yes. Hyperix is free to download and use, with no advertisements or bundled adware.","faq_2_q":"Which Minecraft does it run?","faq_2_a":"Minecraft: Java Edition, with Vanilla, Fabric, Quilt, Forge and NeoForge instances. Sign in with a Microsoft account that owns Java Edition. Ely.by accounts are also supported.","faq_3_q":"Microsoft Store or the direct installer?","faq_3_a":"Both install the same Hyperix app. The Microsoft Store handles installation and updates for you. The direct installer (.exe) may trigger a Windows SmartScreen notice for new releases, so verify the SHA-256 checksum shown on the download page.","faq_4_q":"Is my Microsoft account safe?","faq_4_a":"Sign-in tokens are encrypted with Windows DPAPI, tied to your Windows user account, and never stored in plain text. They stay out of the launcher interface, logs, telemetry and crash reports.","faq_5_q":"Where are my worlds and mods stored?","faq_5_a":"On your PC. Instances, worlds, mods, screenshots and settings stay local, and telemetry never includes world names, mod lists or file paths. You can turn telemetry off in Settings → Privacy. If you use Hyperix Connect, your Hyperix ID and friends list are stored online.","faq_6_q":"Can I play with friends?","faq_6_a":"Yes, from Hyperix 2.0. Sign in to Hyperix Connect, add friends, then open Play with friends to host your world or a managed Vanilla server and invite them. The feature is in Beta.","faq_7_q":"What do I need?","faq_7_a":"Windows 10 version 2004 or later, or Windows 11, on a 64-bit (x64) PC, plus an internet connection for sign-in and downloads. You don't need to install Java first: Hyperix downloads a verified Eclipse Temurin runtime when a game version needs it.","hero_hint":"The download page lets you choose Windows, Linux or Microsoft Store, and shows the SHA-256 checksum.","changelog_all_notes":"All release notes ↗"});
+      Object.assign(translations.en, { credits_eyebrow: 'Credits', credits_title: 'Built together,<br /><em>shipped with care.</em>', credits_lede: 'Hyperix is maintained by one developer, with support from contributors who helped shape the app.', credits_role_maintainer: 'Maintainer', credits_role_contributor: 'Contributor', credits_role_sponsor: 'Sponsor', credits_role_tester: 'Prototype Tester', credits_thanks: 'Thanks also to everyone who tests releases and reports issues. <a href="./support">Get involved ↗</a>', credits_support_label: 'Support development', credits_support_copy: "Donations are voluntary and help cover infrastructure and development time. They don't unlock features or in-game perks." });
       Object.assign(translations.en, { hero_meta_platform: 'Windows · x64', hero_meta_free: 'Free · No ads', hero_meta_sources: 'Modrinth · CurseForge' });
       Object.assign(translations.en, { nav_features: 'Features', nav_gallery: 'Gallery', p2p_step1_label:'01 / HOST', p2p_step2_label:'02 / SHARE', p2p_step3_label:'03 / PLAY' });
       Object.assign(translations.en, {p2p_showcase_kicker:'PLAY WITH FRIENDS / SHOWCASE',p2p_showcase_title:'Your world, shared with friends.',p2p_showcase_subtitle:'A familiar place to start playing together, straight from Hyperix.',p2p_showcase_note:'Preview of the Play with friends experience inside Hyperix Launcher.'});
@@ -1517,7 +1488,7 @@
 
         const notesBtn = document.createElement('a');
         notesBtn.className = 'release-btn secondary';
-        notesBtn.href = './release-notes.html?version=' + encodeURIComponent(release.tag_name);
+        notesBtn.href = './release-notes?version=' + encodeURIComponent(release.tag_name);
         notesBtn.innerHTML = t.rel_btn_notes;
         actions.appendChild(notesBtn);
 
@@ -1610,13 +1581,7 @@
           // 2. Update Primary Download Button & SHA-256
           const exeAsset = latest.assets && latest.assets.find((a) => a.name && a.name.endsWith('.exe'));
           if (exeAsset) {
-            const platformDownload = document.getElementById('available-windows-download');
-            // The hero and platform buttons download the latest installer directly.
-            if (platformDownload && exeAsset.browser_download_url) {
-              platformDownload.href = exeAsset.browser_download_url;
-            }
-            const heroDownload = document.getElementById('primary-download-btn');
-            if (heroDownload && exeAsset.browser_download_url) heroDownload.href = exeAsset.browser_download_url;
+            // The hero and platform buttons open download.html, which finds the installer itself.
 
             if (exeAsset.digest && exeAsset.digest.startsWith('sha256:')) {
               const sha = exeAsset.digest.replace('sha256:', '');
@@ -1680,7 +1645,7 @@
     <script src="./gallery-slider.js?v=gallery-clip-20261107"></script>
     <!-- Motion layer: Lenis smooth scroll, choreographed reveals, section rail -->
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous" defer></script>
-    <script src="./motion.js" defer></script>
+    <script src="./motion.js?v=shapes7-20261206" defer></script>
     <script src="./news-blocks.js" defer></script>
     <script src="./news-teaser.js" defer></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "857de82d4a984d5abd2bb400f3a44d8e"}'></script><!-- End Cloudflare Web Analytics -->

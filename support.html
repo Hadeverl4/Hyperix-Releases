@@ -2,6 +2,7 @@
 <html lang="en" data-hx-particles="galaxy">
   <head>
     <meta charset="UTF-8" />
+    <script>/* Clean URLs: GitHub Pages serves /news for news.html, so hide .html (and index.html) in the address bar. */(function(){var p=location.pathname;if(!/\.html$/.test(p)||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))return;history.replaceState(history.state,'',p.replace(/index\.html$/,'').replace(/\.html$/,'')+location.search+location.hash)})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Hyperix Launcher support and security information." />
     <title>Support — Hyperix Launcher</title>
@@ -16,6 +17,7 @@
     <link rel="stylesheet" href="./pages.css" />
     <link rel="stylesheet" href="./motion.css" />
     <link rel="stylesheet" href="./hx-theme.css" />
+    <link rel="stylesheet" href="./news.css">
   </head>
   <body>
     <canvas id="webgl-canvas" class="webgl-canvas" aria-hidden="true"></canvas>
@@ -24,15 +26,15 @@
 
     <main class="policy-page">
       <nav aria-label="Primary navigation">
-        <a class="brand" href="./index.html" aria-label="Hyperix Launcher home">
+        <a class="brand" href="./" aria-label="Hyperix Launcher home">
           <img class="brand-mark" src="./assets/hyperix-artwork-white.png" alt="" aria-hidden="true" />
           <span>Hyperix <em>Launcher</em></span>
         </a>
         <div class="nav-right">
-          <a class="source-link nav-discover" href="./index.html#features" data-i18n="nav_features">Features</a>
-          <a class="source-link nav-discover" href="./index.html#gallery" data-i18n="nav_gallery">Gallery</a>
-          <a class="source-link nav-news" href="./news.html" data-i18n="nav_news">News</a>
-          <a class="source-link" href="./index.html#changelog" data-i18n="nav_changelog">Changelog</a>
+          <a class="source-link nav-discover" href="./#features" data-i18n="nav_features">Features</a>
+          <a class="source-link nav-discover" href="./#gallery" data-i18n="nav_gallery">Gallery</a>
+          <a class="source-link nav-news" href="./news" data-i18n="nav_news">News</a>
+          <a class="source-link" href="./#changelog" data-i18n="nav_changelog">Changelog</a>
           <a class="source-link" id="nav-store-link" data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer" data-i18n="nav_store">Microsoft Store <span aria-hidden="true">↗</span></a>
           <div class="lang-switch" role="group" aria-label="Language selection">
             <button class="lang-btn" type="button" data-lang="en" aria-label="Switch to English">EN</button>
@@ -59,15 +61,25 @@
         <p data-i18n="support_p_content">Hyperix does not host provider content. Report a mod, modpack, or creator-rights concern first through the relevant provider’s official reporting route. If Hyperix is displaying or handling that content incorrectly, include the provider project URL and an explanation in the issue tracker.</p>
 
         <h2 data-i18n="support_h2_privacy">Privacy requests</h2>
-        <p data-i18n="support_p_privacy">To ask what data Hyperix holds about you, or to correct or delete it, email <a href="mailto:hyperix.contact@gmail.com">hyperix.contact@gmail.com</a>. The <a href="./privacy.html">Privacy Policy</a> explains what is collected.</p>
+        <p data-i18n="support_p_privacy">To ask what data Hyperix holds about you, or to correct or delete it, email <a href="mailto:hyperix.contact@gmail.com">hyperix.contact@gmail.com</a>. The <a href="./privacy">Privacy Policy</a> explains what is collected.</p>
 
         <h2 data-i18n="support_h2_downloads">Official downloads</h2>
         <p data-i18n="support_p_downloads">Download Hyperix only from this page or the official GitHub Releases page. Do not accept executables or sign-in instructions from anyone else.</p>
 
         <h2 id="beta" data-i18n="support_h2_beta">Beta versions</h2>
-        <p data-i18n="support_p_beta_1">Beta versions bring new and experimental features early, such as Perix and Horizon. To get them, open Settings, About this app in Hyperix and turn on Beta channel. Updates then arrive by themselves. See what is new in the <a href="./beta.html">beta changelog</a>.</p>
+        <p data-i18n="support_p_beta_1">Beta versions bring new and experimental features early, such as Perix and Horizon. To get them, open Settings, About this app in Hyperix and turn on Beta channel. Updates then arrive by themselves. See what is new in the <a href="./beta">beta changelog</a>.</p>
         <p data-i18n="support_p_beta_2">Betas may have bugs, so back up your worlds before you update. To go back, turn Beta channel off; you return to the regular version with the next update. To report a beta problem, use Report a bug in Hyperix or the <a href="https://github.com/Hadeverl4/Hyperix-Launcher/issues" target="_blank" rel="noopener">issue tracker</a>, and mention the beta version you use.</p>
       </article>
+      <section class="hx-news-teaser" id="news" aria-labelledby="news-teaser-title" hidden>
+        <div class="hx-news-teaser-head">
+          <div>
+            <p class="eyebrow" data-i18n="news_teaser_eyebrow">Hyperix news</p>
+            <h2 id="news-teaser-title" data-i18n="news_teaser_title">What's new <em>in Hyperix.</em></h2>
+          </div>
+        </div>
+        <div class="news-teaser-list" id="news-teaser-list"></div>
+        <div class="hx-news-teaser-more"><a class="button secondary" href="./news" data-i18n="news_teaser_all">More news <span aria-hidden="true">→</span></a></div>
+      </section>
     </main>
 
     <footer class="hx-footer">
@@ -82,23 +94,23 @@
         <div class="hx-footer-cols" role="navigation" aria-label="Footer">
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_product">Product</span>
-            <a href="./index.html#features" data-i18n="nav_features">Features</a>
-            <a href="./index.html#gallery" data-i18n="nav_gallery">Gallery</a>
-            <a href="./index.html#changelog" data-i18n="nav_changelog">Changelog</a>
-            <a href="./release-notes.html" data-i18n="footer_release_notes">Release notes</a>
-            <a href="./news.html" data-i18n="footer_news">News</a>
+            <a href="./#features" data-i18n="nav_features">Features</a>
+            <a href="./#gallery" data-i18n="nav_gallery">Gallery</a>
+            <a href="./#changelog" data-i18n="nav_changelog">Changelog</a>
+            <a href="./release-notes" data-i18n="footer_release_notes">Release notes</a>
+            <a href="./news" data-i18n="footer_news">News</a>
           </div>
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_get">Get Hyperix</span>
             <a data-store-link hidden href="https://apps.microsoft.com/detail/9nk9fxtbt77t" target="_blank" rel="noreferrer">Microsoft Store</a>
-            <a href="./index.html#available-platforms" data-i18n="footer_download">Download for Windows</a>
-            <a href="./index.html#contributors" data-i18n="footer_donate">Support development</a>
+            <a href="./download" data-i18n="footer_download">Download</a>
+            <a href="./#contributors" data-i18n="footer_donate">Support development</a>
           </div>
           <div>
             <span class="hx-footer-label" data-i18n="footer_col_help">Help &amp; legal</span>
-            <a href="./privacy.html" data-i18n="footer_privacy">Privacy</a>
-            <a href="./terms.html" data-i18n="footer_terms">Terms</a>
-            <a href="./support.html" data-i18n="footer_support">Support</a>
+            <a href="./privacy" data-i18n="footer_privacy">Privacy</a>
+            <a href="./terms" data-i18n="footer_terms">Terms</a>
+            <a href="./support" data-i18n="footer_support">Support</a>
             <a href="mailto:hyperix.contact@gmail.com" data-i18n="footer_contact">Contact <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -127,11 +139,11 @@
           support_h2_content: "Content and rights reports",
           support_p_content: "Hyperix does not host provider content. Report a mod, modpack, or creator-rights concern first through the relevant provider’s official reporting route. If Hyperix is displaying or handling that content incorrectly, include the provider project URL and an explanation in the issue tracker.",
           support_h2_privacy: "Privacy requests",
-          support_p_privacy: "To ask what data Hyperix holds about you, or to correct or delete it, email <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>. The <a href=\"./privacy.html\">Privacy Policy</a> explains what is collected.",
+          support_p_privacy: "To ask what data Hyperix holds about you, or to correct or delete it, email <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>. The <a href=\"./privacy\">Privacy Policy</a> explains what is collected.",
           support_h2_downloads: "Official downloads",
           support_p_downloads: "Download Hyperix only from this page or the official GitHub Releases page. Do not accept executables or sign-in instructions from anyone else.",
           support_h2_beta: "Beta versions",
-          support_p_beta_1: "Beta versions bring new and experimental features early, such as Perix and Horizon. To get them, open Settings, About this app in Hyperix and turn on Beta channel. Updates then arrive by themselves. See what is new in the <a href=\"./beta.html\">beta changelog</a>.",
+          support_p_beta_1: "Beta versions bring new and experimental features early, such as Perix and Horizon. To get them, open Settings, About this app in Hyperix and turn on Beta channel. Updates then arrive by themselves. See what is new in the <a href=\"./beta\">beta changelog</a>.",
           support_p_beta_2: "Betas may have bugs, so back up your worlds before you update. To go back, turn Beta channel off; you return to the regular version with the next update. To report a beta problem, use Report a bug in Hyperix or the <a href=\"https://github.com/Hadeverl4/Hyperix-Launcher/issues\" target=\"_blank\" rel=\"noopener\">issue tracker</a>, and mention the beta version you use.",
           footer_privacy: "Privacy",
           footer_terms: "Terms",
@@ -151,11 +163,11 @@
           support_h2_content: "Báo cáo nội dung & bản quyền",
           support_p_content: "Hyperix không lưu trữ nội dung của nhà cung cấp. Với vấn đề về mod, modpack hoặc quyền tác giả, hãy báo trước qua kênh chính thức của nền tảng đó. Nếu Hyperix hiển thị hoặc xử lý nội dung sai, hãy gửi đường dẫn dự án và mô tả trên trang theo dõi lỗi.",
           support_h2_privacy: "Yêu cầu về quyền riêng tư",
-          support_p_privacy: "Để hỏi Hyperix đang giữ dữ liệu gì về bạn, hoặc yêu cầu sửa hay xoá, vui lòng gửi tới <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>. <a href=\"./privacy.html\">Chính sách quyền riêng tư</a> giải thích những gì được thu thập.",
+          support_p_privacy: "Để hỏi Hyperix đang giữ dữ liệu gì về bạn, hoặc yêu cầu sửa hay xoá, vui lòng gửi tới <a href=\"mailto:hyperix.contact@gmail.com\">hyperix.contact@gmail.com</a>. <a href=\"./privacy\">Chính sách quyền riêng tư</a> giải thích những gì được thu thập.",
           support_h2_downloads: "Tải về chính thức",
           support_p_downloads: "Chỉ tải Hyperix từ trang này hoặc trang GitHub Releases chính thức. Đừng nhận tệp cài đặt hoặc làm theo hướng dẫn đăng nhập từ người khác.",
           support_h2_beta: "Bản beta",
-          support_p_beta_1: "Bản beta mang các tính năng mới và đang thử nghiệm đến sớm hơn, như Perix và Horizon. Để nhận bản beta, mở Cài đặt, mục Về ứng dụng trong Hyperix và bật Kênh beta. Sau đó các bản cập nhật sẽ tự đến. Xem có gì mới trong <a href=\"./beta.html\">nhật ký bản beta</a>.",
+          support_p_beta_1: "Bản beta mang các tính năng mới và đang thử nghiệm đến sớm hơn, như Perix và Horizon. Để nhận bản beta, mở Cài đặt, mục Về ứng dụng trong Hyperix và bật Kênh beta. Sau đó các bản cập nhật sẽ tự đến. Xem có gì mới trong <a href=\"./beta\">nhật ký bản beta</a>.",
           support_p_beta_2: "Bản beta có thể còn lỗi, hãy sao lưu thế giới trước khi cập nhật. Muốn quay lại, tắt Kênh beta; bạn sẽ về bản thường ở lần cập nhật tiếp theo. Để báo lỗi bản beta, dùng Báo lỗi trong Hyperix hoặc <a href=\"https://github.com/Hadeverl4/Hyperix-Launcher/issues\" target=\"_blank\" rel=\"noopener\">trang báo lỗi</a>, và ghi rõ phiên bản beta bạn đang dùng.",
           footer_privacy: "Quyền riêng tư",
           footer_terms: "Điều khoản",
@@ -208,10 +220,12 @@
       setLanguage(savedLang || browserLang || 'en');
     </script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-    <script src="./particle-morph.js" defer></script>
+    <script src="./particle-morph.js?v=shapes7-20261206" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous" defer></script>
     <script src="./nav-state.js" defer></script>
-    <script src="./motion.js" defer></script>
+    <script src="./motion.js?v=shapes7-20261206" defer></script>
+    <script src="./news-blocks.js" defer></script>
+    <script src="./news-teaser.js" defer></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "857de82d4a984d5abd2bb400f3a44d8e"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
