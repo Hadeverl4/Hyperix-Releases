@@ -1,0 +1,83 @@
+# Installed on Hyperix-Releases as .github/workflows/news-schedule.yml by
+# scripts/install-news-schedule.cjs (source: scripts/news-schedule/news-schedule.yml).
+#
+# Puts scheduled News posts live. The owner's PC signs each post ahead and leaves it encrypted
+# on the news-schedule branch; every ten minutes this checks for one that is due and, if there
+# is, decrypts it with NEWS_SCHEDULE_KEY, verifies both signatures against the public keys in
+# .github/news-schedule/, writes the feed and the post page onto gh-pages and pushes.
+# Uses only GitHub's own tools (git, gh, node) and the repository token; no third-party actions.
+name: Scheduled news
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: news-schedule
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Look for a post that is due
+        id: due
+        run: |
+          now=$(date +%s)
+          names=$(gh api "repos/$GITHUB_REPOSITORY/contents/bundles?ref=news-schedule" --jq '.[].name' 2>/dev/null || true)
+          due=no
+          for name in $names; do
+            at=${name%%-*}
+            if [[ "$name" =~ ^[0-9]{10}-[0-9a-f]{8}\.bin$ ]] && (( at <= now )); then due=yes; fi
+          done
+          echo "due=$due" >> "$GITHUB_OUTPUT"
+          echo "Due: $due"
+
+      - name: Check out the runner, gh-pages and the waiting posts
+        if: steps.due.outputs.due == 'yes'
+        run: |
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          url="https://github.com/$GITHUB_REPOSITORY.git"
+          for branch in main gh-pages news-schedule; do
+            git -c "http.https://github.com/.extraheader=$auth" clone -q --depth 1 --branch "$branch" "$url" "$branch"
+            git -C "$branch" config http.https://github.com/.extraheader "$auth"
+            git -C "$branch" config user.name hyperix-pages-bot
+            git -C "$branch" config user.email hyperix-pages-bot@users.noreply.github.com
+          done
+
+      - name: Put due posts live
+        if: steps.due.outputs.due == 'yes'
+        env:
+          NEWS_SCHEDULE_KEY: ${{ secrets.NEWS_SCHEDULE_KEY }}
+        run: |
+          node main/.github/news-schedule/news-schedule-runner.mjs --pages gh-pages --schedule news-schedule \
+            --keys main/.github/news-schedule --report "$RUNNER_TEMP/news-report.json"
+
+      - name: Push gh-pages and the remaining posts
+        if: steps.due.outputs.due == 'yes'
+        run: |
+          git -C gh-pages add --all
+          if [ -n "$(git -C gh-pages status --porcelain)" ]; then
+            git -C gh-pages commit -q -m "news: scheduled post live"
+            git -C gh-pages push -q origin HEAD:gh-pages
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" > /dev/null || echo "Pages build request failed; the next push builds it."
+          fi
+          git -C news-schedule add --all
+          if [ -n "$(git -C news-schedule status --porcelain)" ]; then
+            git -C news-schedule commit -q -m "news: scheduled post published"
+            git -C news-schedule push -q origin HEAD:news-schedule || echo "news-schedule moved on; the next run removes the published bundle."
+          fi
+
+      - name: Announce on Discord
+        if: steps.due.outputs.due == 'yes'
+        env:
+          HYPERIX_DISCORD_WEBHOOK_URL: ${{ secrets.HYPERIX_DISCORD_WEBHOOK_URL }}
+        run: node main/.github/news-schedule/news-schedule-runner.mjs --announce "$RUNNER_TEMP/news-report.json"
