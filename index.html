@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="./mobile-polish.css" />
     <link rel="stylesheet" href="./p2p-showcase.css" />
     <link rel="stylesheet" href="./motion.css" />
-    <link rel="stylesheet" href="./hx-theme.css?v=say-20261206" />
+    <link rel="stylesheet" href="./hx-theme.css?v=trailer2-20261211" />
     <link rel="stylesheet" href="./news.css" />
     <style>html.splash-locked,html.splash-locked body{overflow:hidden!important;overscroll-behavior:none}html.splash-skip .cinematic-intro{display:none!important}</style>
     <script>/* No loading screen: the page opens straight on the hero (the skip path of the old brand splash). */window.hyperixSplashStart=performance.now();window.hyperixSplashMin=0;document.documentElement.classList.add('splash-skip');if('scrollRestoration' in history)history.scrollRestoration='manual';window.scrollTo(0,0);function hxSplashMark(){if(document.body)document.body.classList.add('cinematic-min-elapsed','cinematic-timeout');else document.addEventListener('DOMContentLoaded',hxSplashMark,{once:true})}setTimeout(hxSplashMark,window.hyperixSplashMin);</script>
@@ -111,6 +111,19 @@
           <span data-i18n="hero_meta_free">Free · No ads</span>
           <span data-i18n="hero_meta_sources">Modrinth · CurseForge</span>
         </div>
+      </section>
+      <section class="hx-trailer" id="trailer" aria-labelledby="trailer-title">
+        <div class="hx-trailer-head">
+          <p class="eyebrow" data-i18n="trailer_eyebrow">Trailer</p>
+          <h2 id="trailer-title" data-i18n="trailer_title">Hyperix<br /><em>in one minute.</em></h2>
+        </div>
+        <div class="hx-trailer-frame" data-video="MLYWyRBZJkA" data-video-title="Introducing: Hyperix Launcher">
+          <button class="hx-trailer-play" type="button" aria-describedby="trailer-note">
+            <span class="hx-trailer-icon" aria-hidden="true"></span>
+            <span class="hx-trailer-label" data-i18n="trailer_play">Play the trailer</span>
+          </button>
+        </div>
+        <p class="hx-trailer-note" id="trailer-note"><span data-i18n="trailer_note">The video plays from YouTube and loads only when you press play.</span> <a href="https://www.youtube.com/watch?v=MLYWyRBZJkA" target="_blank" rel="noopener noreferrer" data-i18n="trailer_youtube">Watch on YouTube ↗</a></p>
       </section>
       <section class="hx-say" id="pronunciation" aria-labelledby="say-title">
         <div class="hx-say-head">
@@ -1671,6 +1684,7 @@
     <script src="./news-blocks.js" defer></script>
     <script src="./news-teaser.js" defer></script>
     <script src="./pronunciation.js?v=say-20261206" defer></script>
+    <script src="./trailer.js?v=trailer2-20261211" defer></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "857de82d4a984d5abd2bb400f3a44d8e"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
