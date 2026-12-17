@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "servers": [
+    {
+      "id": "hypixel",
+      "name": "Hypixel",
+      "address": "mc.hypixel.net",
+      "description": "Large Java network with minigames and competitive modes.",
+      "country": "Global",
+      "region": "North America",
+      "tags": ["Minigames", "Network"],
+      "versions": [],
+      "serverType": "network",
+      "source": "hyperkraft",
+      "verified": false,
+      "requiresOfficialAccount": true,
+      "mark": "HY",
+      "detailsPage": true,
+      "links": { "website": "https://hypixel.net", "discord": "https://discord.gg/hypixel", "store": "https://store.hypixel.net" }
+    },
+    {
+      "id": "wynncraft",
+      "name": "Wynncraft",
+      "address": "play.wynncraft.com",
+      "description": "Minecraft MMORPG network with quests, classes, and a persistent world.",
+      "country": "Global",
+      "region": "North America",
+      "tags": ["MMORPG", "Adventure"],
+      "versions": [],
+      "serverType": "mmorpg",
+      "source": "hyperkraft",
+      "verified": false,
+      "requiresOfficialAccount": true,
+      "mark": "WY",
+      "detailsPage": true,
+      "links": { "website": "https://wynncraft.com", "discord": "https://wynn.gg/discord", "store": "https://wynncraft.com/store", "wiki": "https://wynncraft.com/community/wiki" }
+    },
+    {
+      "id": "mcc-island",
+      "name": "MCC Island",
+      "address": "play.mccisland.net",
+      "description": "Competitive minigames inspired by the Minecraft Championship event.",
+      "country": "Global",
+      "region": "Europe",
+      "tags": ["Minigames", "Competitive"],
+      "versions": [],
+      "serverType": "minigames",
+      "source": "hyperkraft",
+      "verified": false,
+      "mark": "MC",
+      "detailsPage": true,
+      "links": { "website": "https://mcchampionship.com/island", "store": "https://store.mccisland.net" }
+    },
+    {
+      "id": "pvp-legacy",
+      "name": "PvP Legacy",
+      "address": "play.pvplegacy.net",
+      "description": "Modern combat practice and configurable PvP kits.",
+      "country": "Global",
+      "region": "North America",
+      "tags": ["PvP", "Practice"],
+      "versions": [],
+      "serverType": "pvp",
+      "source": "hyperkraft",
+      "verified": false,
+      "requiresOfficialAccount": true,
+      "mark": "PV",
+      "detailsPage": true,
+      "links": { "website": "https://pvplegacy.net", "discord": "https://discord.gg/pvplegacy", "store": "https://store.pvplegacy.net" }
+    }
+  ]
+}
