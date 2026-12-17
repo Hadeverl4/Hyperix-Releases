@@ -40,11 +40,16 @@ assets/screenshots/skin-selector-en.png
 assets/screenshots/skin-selector-vi.png
 assets/servers.png
 assets/skin-selector.png
+assets/support-qr.svg
 assets/voice/hyperix-en.wav
 assets/voice/hyperix-vi.wav
 beta.html
 cinematic-experience.js
 cinematic.css
+donate-page.js
+donate.css
+donate.html
+donate.json
 download-page.js
 download.css
 download.html
@@ -56,6 +61,7 @@ horizon-builds.json
 horizon-builds.json.sig
 horizon-follow.json
 horizon-follow.json.sig
+hx-buttons.css
 hx-theme.css
 index.html
 mobile-polish.css
