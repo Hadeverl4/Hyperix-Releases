@@ -1,5 +1,5 @@
 {
   "schema": 1,
-  "goal": { "year": 2027, "target": 1350000, "raised": 0, "updated": "2026-12-17" },
+  "goal": { "year": 2027, "target": 5000000, "raised": 570000, "updated": "2026-12-18" },
   "bank": { "name": "MoMo", "account": "PSG2635113300000017", "holder": "MA NHAT PHONG", "qr": "./assets/support-qr.svg" }
 }
