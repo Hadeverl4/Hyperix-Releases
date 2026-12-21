@@ -1,0 +1,191 @@
+{
+  "id": "hyperix-spider",
+  "title": "Hyperix Spider",
+  "summary": {
+    "en": "Swing between buildings on webs, run on walls and fight with six kinds of web. Craft a silk shooter, or survive a spider's bite.",
+    "vi": "Bắn tơ đu giữa các tòa nhà, chạy trên tường và chiến đấu bằng sáu kiểu tơ. Tự chế máy bắn tơ, hoặc sống sót qua vết nhện cắn."
+  },
+  "description": {
+    "en": "Shoot a web, swing between buildings, let go and flip through the air. You can build a silk shooter, or get bitten by a spider and grow webs of your own. It all works in survival, alone or with friends.\n\n## Features\n\n- **Real swinging.** Webs stick to real blocks. Your speed carries over from one swing to the next, so a good release sends you further.\n- **Run on walls.** Swing or fly close to a wall and your feet find it. You can hang on to the wall and jump off again.\n- **Moves in the air.** Dash, dodge, glide, zip to a ledge, dive, slam the ground or fire yourself from a web slingshot.\n- **Six combat webs.** Bind, pull, shock, bomb, volley and throw. Fire burns webs, shock webs travel through webbed or wet mobs, and webs freeze in snow.\n- **Flow.** Swing with style to fill the Flow bar. Each of its four levels makes you faster and refills web fluid sooner.\n- **Two ways to play survival.** Each has its own strengths, see the table below.\n- **Play together.** Hang a web on a friend and fly behind them, catch a friend who is falling, or stretch a slingshot between two friends.\n- **Make your own races.** Fly a route once to record it, then race against the ghost of the best run.\n- **English and Vietnamese.**\n\n### Silk shooter or spider bite?\n\n| | Silk shooter | Webs of your own |\n| --- | --- | --- |\n| How to get it | Craft it | Survive the mutation after a spider's bite |\n| How to use it | Hold it in either hand | Keep your main hand empty |\n| What it costs | It wears out. Repair it with slime balls | It makes you hungry |\n| Only here | Shock web, web bomb, anchor drones | Climb walls by hand, pull and throw golems and ravagers |\n| Web fluid | 10 per second | 7 per second |\n| Falling | Twice as far as normal | Four times as far as normal |\n\nA normal spider's bite starts the mutation 4% of the time, a cave spider's 15%. The mutation lasts one minute. Milk cures it, but then you get nothing. Once you have the power, you keep it after death.\n\n## How to use\n\n**Craft a silk shooter:** 4 string in the corners, 2 diamonds above and below, 2 blocks of redstone left and right, 1 slime block in the middle. One is enough to play. With one in each hand you can use both hands at once.\n\n![Recipes: silk shooter, repairing it on an anvil, Web Padding, padding on boots and Web Airbag](https://hyperixl.id.vn/mods/hyperix-spider/gallery/923cda15a73b4f9b.png)\n\nTop row: silk shooter, repair on an anvil with slime balls, Web Padding. Bottom row: padding on boots, Web Airbag.\n\n| Do this | What happens |\n| --- | --- |\n| Hold <kbd>Right click</kbd> | Shoot a web ahead and swing. Steer with <kbd>A</kbd> <kbd>D</kbd> or the mouse |\n| Let go | Release the web and keep your speed |\n| <kbd>Space</kbd> while swinging | Leap off with a flip |\n| <kbd>G</kbd> | Zip to a block, kick a mob, or dash ahead |\n| Hold <kbd>Shift</kbd> while swinging | Reel in for a tighter swing |\n| <kbd>Left click</kbd> | Fire the chosen combat web |\n| <kbd>Shift</kbd> + <kbd>G</kbd> | Choose a combat web |\n\nCombat webs are fired from the main hand. If your silk shooter is in the off hand, set a key for \"Fire Web\" in Options > Controls. Right click still opens chests and doors, and <kbd>Space</kbd> still opens an elytra.\n\n<details>\n<summary>More moves</summary>\n\n| Do this | What happens |\n| --- | --- |\n| Tap <kbd>Shift</kbd> while swinging | Swing with both hands. With one silk shooter: switch to a web on the other side |\n| Hold <kbd>Shift</kbd> + <kbd>Right click</kbd>, then let go | Web slingshot. Let go when the bar is full |\n| Hold <kbd>Space</kbd> in the air | Glide. Look down to gain speed, up to gain height |\n| Look down + <kbd>Shift</kbd> in the air | Slam the ground |\n| Look down + <kbd>Left click</kbd> on a mob while falling fast | Dive kick |\n| Double tap <kbd>A</kbd> or <kbd>D</kbd> in the air | Dodge sideways. Nothing can hit you for a moment |\n| Keep <kbd>W</kbd> held next to a wall | Run along the wall |\n| Hold <kbd>Shift</kbd> on a wall | Hang on. <kbd>Space</kbd> jumps off |\n| <kbd>Space</kbd> just as you land | Perfect landing: bounce up and keep your speed |\n\n</details>\n\n<details>\n<summary>The six combat webs</summary>\n\n| Web | Fluid | What it does |\n| --- | ---: | --- |\n| Web Bind | 8 | Holds a mob in place. Three hits wrap it in a cocoon |\n| Web Pull | 10 | Reels a mob in and kicks it away. Also picks up items |\n| Shock Web | 20 | Jumps to up to 4 more enemies. Stronger when they are wet |\n| Web Bomb | 35 | Holds a group and leaves a sticky web that slows mobs |\n| Web Volley | 30 | Hits up to 6 enemies in front of you |\n| Web Throw | 25 | Swings a mob around, then throws it where you look |\n\nA full tank holds 100. The badge next to your hotbar shows the chosen web and how many shots you have left. Bosses, wardens and shulkers are too strong for most of this.\n\n</details>\n\n<details>\n<summary>Softer landings</summary>\n\n- **Web Padding** (4 string, 4 leather, 1 slime ball): craft it together with any boots to fall further unhurt. Up to 3 layers in one pair.\n- **Web Airbag** (4 string, 3 wool, 1 gunpowder, 1 iron ingot, makes 2): carry it with you. It opens by itself when a fall would kill you. Each one works once.\n\n</details>\n\n<details>\n<summary>Make a race</summary>\n\n1. Run `/webrace record <name>` and swing the route you want. Rings appear behind you.\n2. Run `/webrace stop` to save it.\n3. Fly through the first ring to start racing.\n\n`/webrace list` shows the courses here, and `/webrace top <name>` the best times.\n\n</details>\n\n## Requirements\n\n- Minecraft 1.21.1 with Fabric Loader 0.16.9 or newer, and Java 21\n- [Fabric API](https://modrinth.com/mod/fabric-api) 0.116.17 or newer\n- In multiplayer, the server and every player need the mod\n\nPlayer Animation Library is already inside, so you do not have to install it.\n\n## Settings\n\n<details>\n<summary>config/hyperspider.json</summary>\n\nRestart the game after a change. In multiplayer the server's file decides the rules, so use the same web ranges in both.\n\n| Setting | Default | What it does |\n| --- | ---: | --- |\n| `swingRange` | 72 | How far a swing web reaches, in blocks |\n| `zipRange` | 56 | How far a zip reaches, in blocks |\n| `maxSwingSpeed` | 1.6 | Top swinging speed, in blocks per tick |\n| `groundClearance` | 4 | How high above the ground a swing stays |\n| `shooterFallResistance` | 2 | How many times as far you can fall with a silk shooter. 0 means no fall damage |\n| `organicFallResistance` | 4 | The same with webs of your own |\n| `webDamage` | 1 | Multiplies the damage of webs and kicks. 0 makes them harmless |\n| `infiniteFluid` | false | Combat webs cost nothing |\n| `spiderBiteChance` | 0.04 | Chance that a spider's bite starts the mutation, from 0 to 1 |\n| `caveSpiderBiteChance` | 0.15 | The same for cave spiders |\n| `droneAnchors` | true | A small drone becomes the anchor where there is nothing to swing from |\n| `oldWebSeconds` | 30 | How long old webs stay on walls. 0 removes them at once |\n| `punchyArms` | true | Use the arms of Punchy! when it is installed |\n| `speedFov` | true | Widen the view at high speed |\n\nChange the keys in Options > Controls. Operators can use `/webpower give` and `/webpower remove` to hand out webs of your own.\n\n</details>\n\n## Known limits\n\n- It is made for places with height: cities, cliffs, big trees. On open plains the silk shooter sends up small drones to swing from, but they cost a lot of fluid.\n- Multiplayer was tested with three players in a world opened by one of them. A dedicated server, anti-cheat mods and land claim mods have not been tested yet.\n- Tested together with Sodium, Iris with the Photon shader, Better Combat, Punchy! and Punchy! Moves. Not tested with Nvidium.\n- In races, creative flight, elytra, riding and teleporting cancel the run.\n\n## Credits\n\n- Made by **Hadeverl4**, part of Hyperix.\n- Player animations run on [Player Animation Library](https://modrinth.com/mod/player-animation-library) by ZigyTheBird (MIT), which is included.\n- City pictures: [Los Perrito City](https://www.curseforge.com/minecraft/worlds/los-perrito) by Uospag, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the Photon shader by SixthSurge and Voxy by Cortex. They are not part of this mod, and their makers have not endorsed it.",
+    "vi": "Bắn tơ, đu từ tòa nhà này sang tòa nhà khác, thả tay rồi lộn một vòng giữa trời. Bạn có thể tự chế máy bắn tơ, hoặc để nhện cắn rồi tự tạo ra tơ. Chơi được trong sinh tồn, một mình hay cùng bạn bè.\n\n## Có gì trong mod\n\n- **Đu dây thật.** Tơ bám vào khối thật. Đà bay được giữ từ cú đu này sang cú đu sau, thả tay đúng lúc thì bay càng xa.\n- **Chạy trên tường.** Đu hoặc bay sát tường là nhân vật đặt chân lên chạy luôn. Bạn còn bám lại và bật ra khỏi tường được.\n- **Nhiều động tác trên không.** Lướt, lách, lượn, phóng lên mép nhà, bổ nhào, dội đất, hay tự bắn mình đi bằng ná tơ.\n- **Sáu kiểu tơ chiến đấu.** Trói, kéo, điện, bom, chùm và quăng. Lửa đốt cháy tơ, điện lan qua quái dính tơ hoặc bị ướt, còn ở vùng tuyết thì tơ đóng băng.\n- **Flow.** Đu càng khéo thì thanh Flow càng đầy. Có bốn bậc, lên mỗi bậc bạn nhanh hơn và dịch tơ hồi nhanh hơn.\n- **Hai lối chơi trong sinh tồn.** Mỗi lối mạnh một kiểu, xem bảng bên dưới.\n- **Chơi cùng bạn bè.** Móc tơ vào bạn để bay theo sau, đỡ bạn đang rơi, hoặc căng ná giữa hai người bạn.\n- **Tự làm đường đua.** Bay một lần để ghi đường, rồi đua với bóng ma của kỷ lục.\n- **Có tiếng Việt và tiếng Anh.**\n\n### Máy bắn tơ hay để nhện cắn?\n\n| | Máy bắn tơ | Tơ của chính bạn |\n| --- | --- | --- |\n| Cách có | Chế tạo | Sống sót qua cơn đột biến sau khi bị nhện cắn |\n| Cách dùng | Cầm ở tay nào cũng được | Để trống tay chính |\n| Cái giá | Mòn dần, sửa bằng slime ball | Nhanh đói |\n| Chỉ có ở đây | Tơ điện, bom tơ, drone neo | Leo tường bằng tay, kéo và quăng được golem, ravager |\n| Dịch tơ | Hồi 10 mỗi giây | Hồi 7 mỗi giây |\n| Chịu rơi | Gấp 2 lần bình thường | Gấp 4 lần bình thường |\n\nNhện thường cắn có 4% cơ hội gây đột biến, nhện hang là 15%. Cơn đột biến kéo dài một phút. Uống sữa thì khỏi nhưng không được gì. Khi đã có sức mạnh thì chết cũng không mất.\n\n## Cách chơi\n\n**Chế máy bắn tơ:** 4 sợi chỉ ở bốn góc, 2 kim cương ở trên và dưới, 2 khối redstone ở hai bên, 1 khối slime ở giữa. Một máy là chơi được. Cầm mỗi tay một máy thì dùng được các chiêu hai tay.\n\n![Công thức: máy bắn tơ, sửa máy trên đe, đệm tơ, gắn đệm vào giày và túi tơ giảm chấn](https://hyperixl.id.vn/mods/hyperix-spider/gallery/923cda15a73b4f9b.png)\n\nHàng trên: máy bắn tơ, sửa máy bằng slime ball trên đe, đệm tơ. Hàng dưới: gắn đệm vào giày, túi tơ giảm chấn.\n\n| Thao tác | Kết quả |\n| --- | --- |\n| Giữ <kbd>Chuột phải</kbd> | Bắn tơ về phía trước và đu. Lái bằng <kbd>A</kbd> <kbd>D</kbd> hoặc chuột |\n| Thả ra | Buông tơ, giữ nguyên đà |\n| <kbd>Space</kbd> khi đang đu | Bật lên và nhào lộn |\n| <kbd>G</kbd> | Phóng tới khối, lao vào đá quái, hoặc lướt tới trước |\n| Giữ <kbd>Shift</kbd> khi đang đu | Thu dây để đu gắt hơn |\n| <kbd>Chuột trái</kbd> | Bắn kiểu tơ đang chọn |\n| <kbd>Shift</kbd> + <kbd>G</kbd> | Chọn kiểu tơ |\n\nTơ chiến đấu bắn từ tay chính. Nếu chỉ cầm máy ở tay phụ thì gán phím \"Bắn tơ\" trong Options > Controls. Chuột phải vẫn mở rương và cửa, còn <kbd>Space</kbd> vẫn mở elytra như thường.\n\n<details>\n<summary>Các động tác khác</summary>\n\n| Thao tác | Kết quả |\n| --- | --- |\n| Chạm <kbd>Shift</kbd> khi đang đu | Đu bằng hai tay. Nếu chỉ có một máy thì chuyền sang sợi tơ phía bên kia |\n| Giữ <kbd>Shift</kbd> + <kbd>Chuột phải</kbd> rồi thả | Ná tơ. Thả lúc thanh lực đầy là mạnh nhất |\n| Giữ <kbd>Space</kbd> trên không | Lượn. Nhìn xuống để lấy tốc độ, nhìn lên để lấy độ cao |\n| Nhìn xuống + <kbd>Shift</kbd> trên không | Dội đất |\n| Nhìn xuống + <kbd>Chuột trái</kbd> vào quái khi đang rơi nhanh | Đá bổ nhào |\n| Chạm đúp <kbd>A</kbd> hoặc <kbd>D</kbd> trên không | Lách sang bên, trong thoáng chốc không đòn nào trúng |\n| Giữ <kbd>W</kbd> khi ở sát tường | Chạy dọc theo tường |\n| Giữ <kbd>Shift</kbd> trên tường | Bám lại. Nhấn <kbd>Space</kbd> để bật ra |\n| <kbd>Space</kbd> đúng lúc chạm đất | Tiếp đất chuẩn: nảy lên và giữ nguyên đà |\n\n</details>\n\n<details>\n<summary>Sáu kiểu tơ chiến đấu</summary>\n\n| Kiểu tơ | Dịch tơ | Tác dụng |\n| --- | ---: | --- |\n| Tơ trói | 8 | Giữ chân quái. Trúng 3 lần thì bị bọc kén |\n| Tơ kéo | 10 | Kéo quái về rồi đá văng ra. Nhặt được cả vật phẩm |\n| Tơ điện | 20 | Lan sang tối đa 4 quái khác. Mạnh hơn khi quái bị ướt |\n| Bom tơ | 35 | Giữ chân cả nhóm và để lại lưới dính làm chậm quái |\n| Tơ chùm | 30 | Bắn trúng tối đa 6 quái phía trước |\n| Tơ quăng | 25 | Quay con quái vòng vòng rồi ném theo hướng nhìn |\n\nBình đầy có 100 dịch tơ. Huy hiệu cạnh thanh đồ cho biết kiểu tơ đang chọn và còn bắn được mấy lần. Trùm, warden và shulker quá mạnh nên hầu hết các chiêu này không ăn thua.\n\n</details>\n\n<details>\n<summary>Đồ giúp rơi đỡ đau</summary>\n\n- **Đệm tơ** (4 sợi chỉ, 4 da, 1 slime ball): ghép với giày bất kỳ để rơi từ cao hơn mà không đau. Mỗi đôi ghép được tối đa 3 lớp.\n- **Túi tơ giảm chấn** (4 sợi chỉ, 3 len, 1 thuốc súng, 1 thỏi sắt, được 2 cái): cứ mang theo người, túi tự bung khi cú rơi sắp lấy mạng bạn. Mỗi lần dùng hết một túi.\n\n</details>\n\n<details>\n<summary>Làm đường đua</summary>\n\n1. Gõ `/webrace record <tên>` rồi đu theo đường bạn muốn. Các vòng hiện ra sau lưng.\n2. Gõ `/webrace stop` để lưu.\n3. Bay qua vòng đầu tiên là bắt đầu đua.\n\n`/webrace list` liệt kê các đường đua, `/webrace top <tên>` xem thành tích tốt nhất.\n\n</details>\n\n## Cần có\n\n- Minecraft 1.21.1, Fabric Loader 0.16.9 trở lên và Java 21\n- [Fabric API](https://modrinth.com/mod/fabric-api) 0.116.17 trở lên\n- Chơi nhiều người thì server và mọi người chơi đều phải cài mod\n\nPlayer Animation Library đã có sẵn bên trong, không cần cài thêm.\n\n## Tùy chỉnh\n\n<details>\n<summary>config/hyperspider.json</summary>\n\nSửa xong thì mở lại game. Khi chơi nhiều người, file của server quyết định luật chơi, nên để tầm bắn tơ hai bên giống nhau.\n\n| Mục | Mặc định | Tác dụng |\n| --- | ---: | --- |\n| `swingRange` | 72 | Tầm bắn tơ để đu, tính bằng khối |\n| `zipRange` | 56 | Tầm phóng tới khối, tính bằng khối |\n| `maxSwingSpeed` | 1.6 | Tốc độ đu tối đa, tính bằng khối mỗi nhịp game |\n| `groundClearance` | 4 | Cú đu giữ cách mặt đất bao nhiêu khối |\n| `shooterFallResistance` | 2 | Cầm máy bắn tơ thì chịu rơi gấp mấy lần. 0 là không bao giờ đau vì rơi |\n| `organicFallResistance` | 4 | Như trên, khi có tơ của chính mình |\n| `webDamage` | 1 | Hệ số sát thương của tơ và các cú đá. 0 là không gây sát thương |\n| `infiniteFluid` | false | Bắn tơ chiến đấu không tốn dịch tơ |\n| `spiderBiteChance` | 0.04 | Cơ hội đột biến khi bị nhện cắn, từ 0 đến 1 |\n| `caveSpiderBiteChance` | 0.15 | Như trên, với nhện hang |\n| `droneAnchors` | true | Chỗ trống trải thì có drone nhỏ bay lên làm điểm bám |\n| `oldWebSeconds` | 30 | Tơ cũ dính trên tường bao lâu. 0 là tan ngay |\n| `punchyArms` | true | Dùng tay của Punchy! nếu có cài |\n| `speedFov` | true | Mở rộng góc nhìn khi bay nhanh |\n\nĐổi phím trong Options > Controls. Quản trị viên dùng `/webpower give` và `/webpower remove` để cho hoặc thu lại khả năng tự tạo tơ.\n\n</details>\n\n## Giới hạn hiện tại\n\n- Mod hợp với nơi có độ cao: thành phố, vách núi, rừng cây lớn. Ở đồng bằng, máy bắn tơ phóng drone nhỏ lên để đu, nhưng rất tốn dịch tơ.\n- Chơi nhiều người mới thử với ba người, trong thế giới do một người mở ra. Chưa thử trên server riêng, chưa thử chung với mod chống gian lận và mod giữ đất.\n- Đã thử chung với Sodium, Iris có bật shader Photon, Better Combat, Punchy! và Punchy! Moves. Chưa thử với Nvidium.\n- Khi đua, bay sáng tạo, elytra, cưỡi thú hoặc dịch chuyển sẽ làm hủy lượt đua.\n\n## Ghi công\n\n- Tác giả: **Hadeverl4**, thuộc hệ sinh thái Hyperix.\n- Hoạt ảnh nhân vật chạy bằng [Player Animation Library](https://modrinth.com/mod/player-animation-library) của ZigyTheBird (giấy phép MIT), đã gói sẵn trong mod.\n- Ảnh thành phố: map [Los Perrito City](https://www.curseforge.com/minecraft/worlds/los-perrito) của Uospag, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), chụp với shader Photon của SixthSurge và Voxy của Cortex. Những thứ này không nằm trong mod, và tác giả của chúng không bảo trợ cho mod."
+  },
+  "author": "Hadeverl4",
+  "clientSide": "required",
+  "serverSide": "required",
+  "categories": [
+    "adventure",
+    "equipment",
+    "game-mechanics",
+    "transportation",
+    "minigame"
+  ],
+  "license": {
+    "name": "All rights reserved"
+  },
+  "disclosures": {
+    "ai": [
+      "code",
+      "text"
+    ]
+  },
+  "gallery": [
+    {
+      "file": "337a4307bd2ac1e9.jpg",
+      "title": {
+        "en": "Swinging over the city at sunset",
+        "vi": "Đu dây trên thành phố lúc hoàng hôn"
+      }
+    },
+    {
+      "file": "fec91b3660b95a81.jpg",
+      "title": {
+        "en": "Swinging with both hands",
+        "vi": "Đu bằng hai tay"
+      }
+    },
+    {
+      "file": "2b83b63c3fecba4e.jpg",
+      "title": {
+        "en": "Between the towers",
+        "vi": "Giữa những tòa tháp"
+      }
+    },
+    {
+      "file": "442b4eb9c01231b3.jpg",
+      "title": {
+        "en": "Morning swing",
+        "vi": "Đu dây buổi sáng"
+      }
+    },
+    {
+      "file": "6bea79846b70082c.jpg",
+      "title": {
+        "en": "Plenty of room to swing",
+        "vi": "Cả thành phố để đu"
+      }
+    },
+    {
+      "file": "256baf8585837189.jpg",
+      "title": {
+        "en": "High above the street",
+        "vi": "Cao trên lòng đường"
+      }
+    },
+    {
+      "file": "f2f672055a235719.jpg",
+      "title": {
+        "en": "Running along a wall",
+        "vi": "Chạy dọc theo tường"
+      }
+    },
+    {
+      "file": "cc15ad8e57ebc02c.jpg",
+      "title": {
+        "en": "High Flow leaves a trail of light",
+        "vi": "Flow cao để lại vệt sáng"
+      }
+    },
+    {
+      "file": "701376f0855eb1bc.jpg",
+      "title": {
+        "en": "Diving to gain speed",
+        "vi": "Bổ nhào để lấy tốc độ"
+      }
+    },
+    {
+      "file": "f940d07d3bb47206.jpg",
+      "title": {
+        "en": "Choosing a combat web",
+        "vi": "Chọn kiểu tơ chiến đấu"
+      }
+    },
+    {
+      "file": "5b30ab04f8094968.jpg",
+      "title": {
+        "en": "Swinging in first person",
+        "vi": "Đu dây ở góc nhìn thứ nhất"
+      }
+    },
+    {
+      "file": "de60e449302ee4f3.jpg",
+      "title": {
+        "en": "The web slingshot",
+        "vi": "Ná tơ"
+      }
+    },
+    {
+      "file": "40eb2fbc024bc78d.jpg",
+      "title": {
+        "en": "Drones hold the webs where there is nothing else",
+        "vi": "Drone giữ tơ ở nơi trống trải"
+      }
+    },
+    {
+      "file": "0b30e9ea1c317d9d.jpg",
+      "title": {
+        "en": "Ground slam",
+        "vi": "Dội đất"
+      }
+    },
+    {
+      "file": "b620a57cd9f66e67.jpg",
+      "title": {
+        "en": "Web Bomb",
+        "vi": "Bom tơ"
+      }
+    },
+    {
+      "file": "e3b7eea114caa022.jpg",
+      "title": {
+        "en": "Webs burn",
+        "vi": "Tơ bắt lửa"
+      }
+    },
+    {
+      "file": "6ffa02f7d6820bdb.jpg",
+      "title": {
+        "en": "Pull a mob in, then kick it away",
+        "vi": "Kéo quái về rồi đá văng ra"
+      }
+    },
+    {
+      "file": "d5a07ec3547249b1.jpg",
+      "title": {
+        "en": "Strong enough to throw an iron golem",
+        "vi": "Đủ khỏe để quăng cả golem sắt"
+      }
+    },
+    {
+      "file": "923cda15a73b4f9b.png",
+      "title": {
+        "en": "Recipes",
+        "vi": "Công thức chế tạo"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "channel": "release",
+      "published": "2026-12-21",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": "hyperix-spider-1.0.0.jar",
+      "sha256": "02cc48156eb0efb187076ca7ba90a02fd3ba08299b2eaa8f0090bc94408ce85c",
+      "size": 1518995,
+      "requires": [
+        {
+          "modrinth": "P7dR8mSH"
+        }
+      ],
+      "changelog": {
+        "en": "First release.\n\n- Swing on webs, zip to ledges, dash, glide, dive and run on walls\n- Six combat webs that react with fire, water and snow\n- Two ways to get webs in survival: craft a silk shooter or survive a spider's bite\n- Flow, which rewards good swinging with more speed\n- Swing with friends, catch them when they fall, and race on courses you make yourself",
+        "vi": "Bản phát hành đầu tiên.\n\n- Đu dây, phóng lên mép nhà, lướt, lượn, bổ nhào và chạy trên tường\n- Sáu kiểu tơ chiến đấu, có phản ứng với lửa, nước và tuyết\n- Hai cách để có tơ trong sinh tồn: chế máy bắn tơ hoặc sống sót qua vết nhện cắn\n- Flow: đu càng khéo thì càng nhanh\n- Đu cùng bạn bè, đỡ bạn khi rơi, và đua trên đường tự làm"
+      }
+    }
+  ]
+}
