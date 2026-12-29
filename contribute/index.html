@@ -1,13 +1,14 @@
 <!doctype html><html lang="vi"><head>
   <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; font-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39; https://api-skins.hyperixl.id.vn https://nmqfvpivtsjtpqrkdfxt.supabase.co; base-uri &#39;none&#39;; form-action &#39;none&#39;; object-src &#39;none&#39;">
   <meta name="referrer" content="no-referrer">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Đóng góp skin — Hyperix</title>  <script type="module" crossorigin src="/contribute/assets/index-BXoaQFpp.js"></script>
-  <link rel="stylesheet" crossorigin href="/contribute/assets/index-BmhXrc_V.css">
-</head><body><nav class="partner-bar" aria-label="Hyperix Partner"><a href="/" class="brand">Hyperix</a><a href="/partner/" class="back">← Partner</a><span class="title">Đóng góp skin</span></nav>
-<main class="page">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skin — Hyperix Partner</title>  <script type="module" crossorigin src="/contribute/assets/index-KKRnF9wM.js"></script>
+  <link rel="stylesheet" crossorigin href="/contribute/assets/index-Cu6Ajb2E.css">
+</head><body><nav class="partner-bar" aria-label="Hyperix Partner"><a href="/" class="brand">Hyperix</a><a href="/partner/" class="back">← Partner</a><span class="title">Skin</span><div id="tabs" class="partner-tabs" hidden><button id="open-send" type="button" aria-current="page">Gửi skin</button><button id="open-review" type="button" aria-current="false">Duyệt skin</button></div><button id="logout" type="button" hidden>Đăng xuất</button></nav>
+<main>
+<div id="send-tab" class="page">
 <header class="hero"><p class="eyebrow">HYPERIX COMMUNITY</p><h1>Chia sẻ skin của bạn</h1><p>Gửi skin để Hyperix xét duyệt. Skin được chấp nhận sẽ xuất hiện trong Store của launcher sau khi xuất bản.</p></header>
 <section id="auth" class="card account" aria-label="Tài khoản">
-<div class="account-row"><div><h2>Tài khoản</h2><p id="identity">Đăng nhập bằng tài khoản Microsoft để gửi skin.</p></div><div class="account-actions"><button id="login" class="primary">Đăng nhập Microsoft</button><button id="logout" hidden>Đăng xuất</button></div></div>
+<div class="account-row"><div><h2>Tài khoản</h2><p id="identity">Đăng nhập bằng tài khoản Microsoft để gửi skin.</p></div><div class="account-actions"><button id="login" class="primary">Đăng nhập Microsoft</button></div></div>
 <div id="profile-panel" class="profile" hidden><label for="contributor-name">Tên người đóng góp</label><div class="inline-field"><input id="contributor-name" type="text" maxlength="40" autocomplete="nickname" placeholder="Tên bạn muốn người duyệt nhìn thấy"><button id="save-profile" type="button" disabled>Lưu tên</button></div><p id="profile-status" class="hint">Đặt tên trước khi gửi skin. Tên này chỉ giúp nhận diện bài đóng góp, không thay đổi tài khoản launcher.</p></div>
 <p class="privacy-note">Bạn đăng nhập Microsoft qua Supabase. Hyperix lưu mã tài khoản, tên người đóng góp và skin bạn gửi để xét duyệt. Xem <a href="/privacy.html">Chính sách quyền riêng tư</a>.</p>
 </section>
@@ -25,4 +26,13 @@
 <aside class="card preview-card" aria-label="Xem trước skin"><h2>Xem trước</h2><div id="preview-3d" class="viewer" data-state="empty"><p class="viewer-note">Chọn file PNG để xem skin 3D.</p></div><div class="flat"><img id="preview" hidden alt="Bản trải phẳng skin đang chọn"><span class="hint">Kéo hình 3D để xoay. Kiểu tay theo lựa chọn trong phần gửi skin.</span></div></aside>
 </div>
 <section class="card"><div class="section-head"><h2>Bài đã gửi</h2><button id="refresh" disabled>Tải lại</button></div><p class="hint">Ảnh chờ chỉ dành cho bạn và người xét duyệt. Bài chờ hết hạn sau 30 ngày. Ảnh bị từ chối sẽ được xóa.</p><div id="history" class="history"></div></section>
+</div>
+<div id="review-tab" class="page page-wide" hidden>
+<header class="hero"><p class="eyebrow">HYPERIX COMMUNITY</p><h1>Duyệt skin đóng góp</h1><p>Chỉ skin được duyệt mới được xếp hàng xuất bản lên Store công khai.</p></header>
+<section id="limits-panel" class="card limits" hidden><div><h2>Giới hạn đóng góp mỗi người</h2><p id="limits-status" class="hint"></p><p class="hint">Tắt để bỏ mức 3 bài chờ và 5 lượt gửi trong 24 giờ. Trần dung lượng hệ thống, kiểm tra PNG và bước xét duyệt vẫn được giữ.</p></div><button id="limits-toggle" type="button" role="switch" aria-checked="true" disabled>Bật giới hạn</button></section>
+<p id="review-message" class="message" role="status"></p>
+<div class="section-head queue-head"><h2>Hàng chờ duyệt</h2><span id="count" class="hint"></span><button id="queue-refresh" disabled>Tải lại hàng chờ</button></div>
+<div class="review-layout"><section id="queue" class="queue" aria-label="Hàng chờ duyệt"></section>
+<aside id="preview-panel" class="card preview-card" aria-label="Xem trước 3D" hidden><h2 id="preview-title">Xem trước 3D</h2><p id="preview-meta" class="hint"></p><div id="review-3d" class="viewer" data-state="empty"><p class="viewer-note">Bấm vào một bài để xem skin 3D.</p></div><p class="hint">Kéo để xoay. Bấm vào bài khác trong hàng chờ để đổi skin.</p></aside></div>
+</div>
 </main></body></html>
